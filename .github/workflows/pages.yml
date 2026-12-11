@@ -1,0 +1,43 @@
+name: Deploy GitHub Pages
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+        id: pages
+      - name: Build reviewed public site
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          unzip -q Between-Poems-and-Programming-Repository.zip -d "$RUNNER_TEMP/site-source"
+          cd "$RUNNER_TEMP/site-source/between-poems-and-programming"
+          python3 build.py --site-url "$SITE_URL"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/site-source/between-poems-and-programming/dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
