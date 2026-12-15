@@ -1,0 +1,276 @@
+@font-face {
+  font-family: "Archive Serif TC";
+  src: url("../fonts/noto-serif-tc-archive.woff") format("woff");
+  font-display: swap;
+}
+
+:lang(zh-Hant),
+#reader .passage .chinese,
+#reader .parallel-labels span:first-child,
+#sons .series-cn,
+.seal-han,
+.tile .tile-art-gongzi {
+  font-family:
+    "Archive Serif TC", "Noto Serif CJK TC", "Songti TC", PMingLiU, serif;
+}
+
+.page {
+  display: block;
+}
+[hidden] {
+  display: none !important;
+}
+.site-nav a {
+  border-bottom: 1px solid transparent;
+  padding: 6px 0;
+  color: #6e624f;
+  font:
+    11px Arial,
+    sans-serif;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.site-nav a[aria-current] {
+  color: var(--ink);
+  border-color: currentColor;
+}
+.site-nav a:hover {
+  color: var(--ink);
+}
+:focus-visible {
+  outline: 2px solid #8a6034;
+  outline-offset: 4px;
+}
+.dark :focus-visible {
+  outline-color: #dbc49b;
+}
+.reader-paper :focus-visible {
+  outline-color: #8a6034;
+}
+.skip-link {
+  position: absolute;
+  z-index: 5;
+  padding: 10px 14px;
+  background: var(--paper);
+  transform: translateY(-150%);
+}
+.skip-link:focus {
+  transform: none;
+}
+a.smallbtn {
+  display: inline-block;
+  text-decoration: none;
+}
+a.tile,
+a.volume,
+.letter-index-item,
+.letter-back,
+.letter-begin {
+  text-decoration: none;
+}
+a.volume:hover,
+a.volume:focus-visible {
+  border-color: #bca886;
+}
+#letters .letter-header :is(h1, h2) {
+  font-size: clamp(30px, 4vw, 44px);
+  color: #503b37;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+}
+#letters .letter-index .index-copy em {
+  color: #795c51;
+}
+#letters .letters-copy a.letter-begin,
+.letter-back {
+  text-decoration: none;
+}
+#letters .letter-index-item[aria-current] {
+  background: #f5ede4;
+}
+.letter-reading .wrap {
+  max-width: 946px;
+}
+.work-entry {
+  max-width: 670px;
+  margin-inline: auto;
+}
+.work-entry .volume .cover {
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+.work-entry .volume h1 {
+  margin: 10px 0;
+  font-size: clamp(27px, 5vw, 46px);
+}
+.work-entry .volume .tile-copy {
+  min-height: 0;
+}
+.work-entry .cover > img {
+  position: absolute;
+  inset: 0;
+}
+#reader .yue-note {
+  scroll-margin-top: 9rem;
+}
+#reader iframe {
+  background: #101819;
+}
+#reader .passage :is(.chinese, .english) {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+#reader .yue-readerbar label {
+  color: #655a4c;
+}
+#reader .proof-page {
+  max-width: 100%;
+}
+@media (max-width: 680px) {
+  #reader .yue-note {
+    scroll-margin-top: 15px;
+  }
+}
+@media (max-width: 440px) {
+  #music .track-illustrated {
+    grid-template-columns: 92px minmax(0, 1fr);
+  }
+  #music .track-illustrated > .smallbtn {
+    grid-column: 1 / -1;
+    max-width: 100%;
+    white-space: normal;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Preserve the paper and accent colors while increasing small-text contrast. */
+:root {
+  --muted: #746650;
+}
+#letters
+  :is(.letters-copy .eyebrow, .letter-header .eyebrow, .letter-index-number) {
+  color: #7e5e52;
+}
+.proof-companion p,
+.letter-rose figcaption {
+  color: #7e5e52;
+}
+.binding span:first-child,
+.binding small {
+  color: #f3e1b7;
+}
+#reader .reader-paper {
+  --muted: #746650;
+}
+#reader .reader-paper .reader-head .eyebrow,
+#reader .reader-paper .parallel-labels,
+#reader .annotation-guide,
+#reader .reader-paper .yue-author-note h3 span,
+#reader .yue-source-group h4 {
+  color: #725d41;
+}
+.video-play-icon::before {
+  content: "";
+  margin-inline-start: 4px;
+  border-block: 10px solid transparent;
+  border-inline-start: 15px solid currentColor;
+}
+
+.binding strong,
+.binding span:first-child,
+.binding small {
+  color: #f7e7c1;
+}
+#reader .yue-text-heading > span,
+#reader .yue-sources > .eyebrow {
+  color: #725d41;
+}
+
+#sui .volume :is(.eyebrow, .status) {
+  color: #f4dfb4;
+  font-size: 0.8125rem;
+  letter-spacing: 0.045em;
+}
+
+#sui .portrait-credit {
+  margin-top: 25px;
+  color: #ddd3bf;
+  font-size: 0.875rem;
+}
+
+#yue-reader :is(.modern, .modern-edition-title, .modern-label) {
+  display: none;
+}
+
+#yue-reader:is([data-mode="modern"], [data-mode="chinese-parallel"])
+  :is(.modern, .modern-edition-title) {
+  display: block;
+}
+
+#yue-reader:is([data-mode="modern"], [data-mode="chinese-parallel"])
+  :is(.english, .english-label) {
+  display: none;
+}
+
+#yue-reader[data-mode="modern"]
+  :is(.chinese, .annotation-toggle, .annotation-guide) {
+  display: none;
+}
+
+#reader #yue-reader[data-mode="modern"] .passage {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+#yue-reader .modern {
+  color: #37342f;
+  font-size: clamp(17px, 1.75vw, 21px);
+  line-height: 1.95;
+}
+
+#reader #yue-reader[data-mode="chinese-parallel"] :is(.passage, .parallel-labels) {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(18px, 3vw, 40px);
+}
+
+#reader #yue-reader[data-mode="chinese-parallel"] .parallel-labels {
+  display: grid;
+}
+
+#yue-reader .passage-language {
+  display: none;
+}
+
+#yue-reader[data-mode="chinese-parallel"] .parallel-labels > span {
+  padding: 6px 12px;
+  color: #534235;
+  background: #eae0cd;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+#yue-reader[data-mode="chinese-parallel"] :is(.modern-label, .passage .modern) {
+  display: block;
+  background: #e8eee6;
+  color: #293e35;
+  border-inline-start: 3px solid #7f9988;
+}
+
+#yue-reader[data-mode="chinese-parallel"] .passage .modern {
+  align-self: stretch;
+  padding: clamp(10px, 1.6vw, 20px);
+}
+
+#yue-reader[data-mode="chinese-parallel"] .passage:not(.note-passage) .chinese {
+  padding-block: clamp(10px, 1.6vw, 20px);
+}

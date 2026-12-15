@@ -1,0 +1,650 @@
+<section class="page dark" id="reader"><div class="wrap">
+<div class="reader-top">
+<a class="smallbtn" data-page="sui" href="{{route:sui}}">← Back to collection</a><a class="smallbtn" href="{{route:reader-yan}}">Volume II · <span lang="zh-Hant">江都燕王賦</span> →</a><span class="eyebrow">Volume I · Reading edition</span>
+</div>
+<div class="pagehead yue-title">
+<h1 lang="zh-Hant">東都越王賦</h1>
+<h2>Rhapsody on the Prince of Yue</h2>
+<blockquote class="yue-epigraph"><div class="edition-epigraph-text">“From this day forth, through every life to come, may I never again be born into the house of emperors.”</div></blockquote>
+</div>
+<nav class="yue-reading-menu" aria-label="Explore the Prince of Yue edition">
+<a class="yue-menu-primary" href="{{route:reader}}#yue-reader"><span>Read the Rhapsody</span><small lang="zh-Hant">閱讀正文</small><span class="yue-menu-arrow" aria-hidden="true">↓</span></a>
+<a href="{{route:reader}}#yue-preface" data-open-preface><span>Author’s Note</span><small lang="zh-Hant">作者序</small><span class="yue-menu-arrow" aria-hidden="true">↓</span></a>
+<a data-analytics-event="music-video-jump" href="{{route:reader}}#yue-video"><span>Music &amp; Video</span><small lang="zh-Hant">詞曲與影片</small><span class="yue-menu-arrow" aria-hidden="true">↓</span></a>
+</nav>
+<figure class="yue-portrait-hero"><img alt="Artistic reconstruction of Yang Tong, Prince of Yue" src="{{asset}}portraits/yang-tong-reader.webp" srcset="{{asset}}portraits/yang-tong-reader-560.webp 560w, {{asset}}portraits/yang-tong-reader.webp 1200w" sizes="(max-width: 800px) 90vw, 760px" width="1200" height="900" loading="lazy" decoding="async"><figcaption><strong>Yang Tong · Prince of Yue</strong><br>Artistic reconstruction signed “隋音錄 · Katherine Liang”</figcaption></figure>
+<section id="yue-video" tabindex="-1" class="yue-film" aria-labelledby="yue-film-title">
+<div class="yue-film-heading"><div><p class="yue-film-kicker">Musical adaptation <span lang="zh-Hant">· 詞曲</span></p><h2 id="yue-film-title">Watch the rhapsody <span lang="zh-Hant">影片欣賞</span></h2></div></div>
+<a aria-label="Play video: Rhapsody on the Prince of Yue" class="video-poster" href="https://www.youtube.com/watch?v=1rL19MfXMPI" rel="noopener noreferrer" target="_blank" data-video-id="1rL19MfXMPI"><div class="player youtube-player" id="yue-video-player"><img alt="The Prince of Yue music video thumbnail" src="{{asset}}media/yue-video-poster-1280.jpg" width="1280" height="720" loading="lazy" decoding="async"></div><span class="yue-film-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg><span>Play video</span></span></a>
+<div class="yue-film-footer">
+  <div>
+    <p class="yue-film-credit">Original literary work, lyrics &amp; video production — Katherine Liang</p>
+    <p class="yue-film-credit">AI-generated music &amp; vocals</p>
+  </div>
+  <a class="yue-film-external" data-analytics-event="music-youtube-link" href="https://www.youtube.com/watch?v=1rL19MfXMPI" rel="noopener noreferrer" target="_blank">Watch on YouTube <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4h9v9M16 4 5 15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</div>
+<aside class="film-pronunciation-note" data-film-note-mode="en" aria-label="Pronunciation note · 讀音說明">
+  <div class="film-note-heading"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 20V6M12 6C9 3 5 4 3 5v14c3-1 6-1 9 1M12 6c3-3 7-2 9-1v14c-3-1-6-1-9 1M6 9h3M6 12h3M15 9h3M15 12h3"></path></svg><span lang="zh-Hant">讀音說明</span><span aria-hidden="true">·</span><span>Pronunciation Note</span></div>
+  <div class="film-note-language" role="group" aria-label="Pronunciation note language · 讀音說明語言"><button type="button" data-film-note-lang="en" aria-pressed="true">English</button><button type="button" data-film-note-lang="zh" aria-pressed="false" lang="zh-Hant">中文</button></div>
+  <div class="film-note-columns"><p lang="zh-Hant">受限於人工智能歌唱技術，影片中部分字詞的讀音或有不準之處。讀者可於下方正文開啟讀音輔助，選擇注音符號或漢語拼音，以供參考。</p><p lang="en">Due to limitations in AI-generated singing, some Chinese characters may be pronounced incorrectly in the musical rendition. For reference, readers may enable Zhuyin (Bopomofo) or Hanyu Pinyin in the reading edition below.</p></div>
+  <a data-jump-pronunciation href="{{route:reader}}#yue-pronunciation-label">Pronunciation assistance <span lang="zh-Hant">讀音輔助</span><span aria-hidden="true">↓</span></a>
+</aside>
+
+</section>
+<section class="yue-preface" id="yue-preface" tabindex="-1" data-preface-mode="en" data-preface-expanded="false" aria-labelledby="yue-note-title">
+<header class="preface-header"><div class="preface-kicker">From the author · 創作手記</div><svg class="preface-lotus" viewBox="0 0 140 72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M70 51C54 42 52 26 70 7C88 26 86 42 70 51Z"/><path d="M70 51C51 50 35 35 34 17C54 20 67 31 70 51ZM70 51C89 50 105 35 106 17C86 20 73 31 70 51Z"/><path d="M70 51C49 59 26 48 17 30C38 27 58 38 70 51ZM70 51C91 59 114 48 123 30C102 27 82 38 70 51Z"/><path d="M70 51C54 65 34 61 23 52M70 51C86 65 106 61 117 52M70 51V64M42 65H98M52 69H88"/><path d="M8 47H15M125 47H132" opacity=".55"/></g><circle cx="70" cy="3" r="1.5" fill="currentColor"/></svg><h2 id="yue-note-title">Author’s Note <span lang="zh-Hant">《東都越王賦》小序</span></h2><p class="preface-byline">Katherine Liang</p></header>
+<div class="preface-controls" role="group" aria-label="Author’s note language">
+<button type="button" data-preface-lang="en" aria-pressed="true">English</button><button type="button" data-preface-lang="zh" aria-pressed="false" lang="zh-Hant">中文</button><button type="button" data-preface-lang="both" aria-pressed="false" aria-label="Both Chinese and English">Both</button>
+</div>
+<div class="preface-parallel" id="preface-text">
+  <div class="preface-parallel-head" aria-hidden="true"><span lang="zh-Hant">中文 · 作者序</span><span lang="en">English · Author’s Note</span></div>
+  <div class="preface-pair">
+    <div class="preface-cell" lang="zh-Hant"><p>初讀越王楊侗之傳，感其遭際，不禁垂淚，久久不能釋懷。然而，真正令我念念不忘的，並不只是他一生的悲苦，更是他在苦難之中所展現的勇氣與溫厚。</p></div>
+    <div class="preface-cell" lang="en"><p>The first time I read the biography of Yang Tong, the Prince of Yue, I found myself in tears, and his story has stayed with me ever since. What I cannot forget, however, is not merely the suffering he endured, but the courage and warmth of character he retained in the midst of it.</p></div>
+  </div>
+  <div class="preface-pair">
+    <div class="preface-cell" lang="zh-Hant"><p>江都凶問傳至東都之時，他不過十餘歲。實難想像，當年那個驟失皇祖的少年，是如何在尚未平復的悲傷之中，振作精神，應對四方之變。若易地而處，我又能否有他那般勇氣？</p></div>
+    <div class="preface-cell" lang="en"><p>When news of the tragedy at Jiangdu reached the Eastern Capital, he was still in his teens. It is difficult to imagine how that young prince, having just lost his grandfather, managed to gather himself in the midst of such grief and face a world falling apart around him. I often wonder whether, had I been in his place, I would have had that kind of courage.</p></div>
+  </div>
+  <div class="preface-pair">
+    <div class="preface-cell" lang="zh-Hant"><p>人經離喪，屢遭背棄，往往因曾受人情之薄，而漸失待人之厚。然而元文都臨難，他慟哭而遣之；及群臣勸禪，他雖已無權柄可恃，卻仍能凜然抗辭，當面詰問諸公；退朝之後，又對母親垂淚。我從不以為眼淚有損於風骨。身處險惡之世，尚有不肯屈從之勇，亦有不忍他人受苦之心，於我而言，是極為珍貴的品性。</p></div>
+    <div class="preface-cell" lang="en"><p>Grief and repeated betrayal can harden the heart, and over time, compassion can give way to apathy. Yet when his minister Yuan Wendu went to his death, Yang Tong wept as he sent him away. Later, when his ministers urged him to abdicate, he had little power left to rely upon, yet he still stood his ground and openly challenged them. After leaving court, he wept before his mother. I have never believed that tears diminish a person’s strength of character. To retain, in a treacherous world, both the courage to stand firm and a heart that cannot bear the suffering of others is, to me, something rare and deeply precious.</p></div>
+  </div>
+  <div class="preface-pair">
+    <div class="preface-cell" lang="zh-Hant"><p>有時思及東都歲饑，不知他幽居含涼殿的那些日子，可曾吃得飽飯？夜來可曾安眠？昔日尚能退朝而對慈母垂淚，後來又有多少日子，不曾見過母親？愈是念及其人，便愈覺史冊寥寥數語，終究難以道盡。</p></div>
+    <div class="preface-cell" lang="en"><p>Sometimes I think of the famine in Luoyang and wonder about the days he spent confined in the Hall of Coolness (含涼殿). Did he have enough to eat? Was he able to sleep at night? Once, he could at least leave the court and weep before his mother; later, how many days went by without seeing her? The more I think about him, the more I feel that those few lines in the historical records could never tell the whole of his story.</p></div>
+  </div>
+  <div class="preface-pair">
+    <div class="preface-cell" lang="zh-Hant"><p>及至臨終，求見慈母而不得，唯有焚香禮佛，願來世不復生於帝王尊貴之家。飲鴆之後，竟未即死，彷彿菩薩慈悲護念，不忍其命遽絕；然而世間惡人，終不肯留此一線生機，復以帛縊之。年歲如此之短，何以竟須歷盡人間如許苦楚？</p></div>
+    <div class="preface-cell" lang="en"><p>In his final moments, when he was denied even one last meeting with his mother, all he could do was burn incense and pray to the Buddha, wishing never again to be born into the house of emperors. After drinking the poison, he did not die at once, as though the Bodhisattvas, in their compassion, were reluctant to let his life end so soon. But his persecutors would show him no such mercy, and he was strangled with silk. His years were so few. Why did he have to bear so much of this world’s sorrow?</p></div>
+  </div>
+  <div class="preface-pair">
+    <div class="preface-cell" lang="zh-Hant"><p>常想他日若得至洛陽，當往何處祭他？然北邙草木歲歲榮枯，洛水千載長流；斯人墳塚，今在何方？三千世界，浩浩無垠；欲尋一人，竟無處可尋。<br>萬古長河，悠悠不盡；一念未泯，何以寄懷？</p></div>
+    <div class="preface-cell" lang="en"><p>I often wonder where I might go to pay my respects if I ever visited Luoyang. For more than a thousand years, the grass and trees on Mount Beimang have flourished and withered with the seasons, and the Luo River has flowed on. But where does his grave lie today? In a universe without end, I look for a single soul and find no trace of him. Across the long, unbroken sweep of time, this quiet grief refuses to fade, yet has nowhere to rest.</p></div>
+  </div>
+  <div class="preface-pair">
+    <div class="preface-cell" lang="zh-Hant"><p>後讀《國清百錄》，至其皇祖所願「生生世世，還生佛家」八字，一瞬之間，所想到的竟是越王臨終之言：「從今以去，願不生帝王尊貴之家。」</p></div>
+    <div class="preface-cell" lang="en"><p>Later, while reading <em>The Hundred Records of the Temple of National Purity</em> (《國清百錄》), I came across a Bodhisattva vow his grandfather had made years earlier: “Life after life, age after age, may we be born again into the family of the Buddha.”</p><p>In that instant, what came to mind was Yang Tong’s final prayer: “From this day forth, may I never again be born into the house of emperors.”</p></div>
+  </div>
+  <div class="preface-pair">
+    <div class="preface-cell" lang="zh-Hant"><p>既無從慰其昔日之苦，惟願其終得所安。昔在人間，欲見慈母一面而不可得；今若蓮華化生，願得再見慈母，親顏如昔，朝夕相伴，更無別離之期。</p></div>
+    <div class="preface-cell" lang="en"><p>I cannot undo what he suffered; I can only pray that he has at last found peace. In this world, he was denied even a final glimpse of his mother. If he has been reborn from a lotus in the Pure Land, I hope that he has found her again, her face just as he remembered it, and that they may spend their days together, never again to be parted.</p></div>
+  </div>
+  <div class="preface-pair">
+    <div class="preface-cell" lang="zh-Hant"><p>遂以此意作《東都越王賦》。</p></div>
+    <div class="preface-cell" lang="en"><p>It was with this wish in my heart that I composed the <em>Rhapsody on the Prince of Yue</em> (《東都越王賦》).</p></div>
+  </div>
+</div>
+<div class="preface-disclosure"><button type="button" class="preface-expand" aria-controls="preface-text" aria-expanded="false"><span data-preface-expand-label>Read the full author’s note</span><span class="preface-expand-icon" aria-hidden="true">↓</span></button>
+<small data-preface-time>About 3 min read · 約三分鐘</small>
+</div>
+<footer class="preface-footer"><span aria-hidden="true">❦</span><a href="{{route:reader}}#yue-reader" class="preface-next">Continue to the rhapsody <span lang="zh-Hant">閱讀正文</span> ↓</a></footer>
+</section>
+<div class="reader-paper" data-mode="both" id="yue-reader" tabindex="-1">
+<nav class="yue-reader-shortcuts" aria-label="Return to other parts of the edition"><a href="{{route:reader}}#yue-preface" data-open-preface>↑ Author’s Note <span lang="zh-Hant">作者序</span></a><a data-analytics-event="music-video-jump" href="{{route:reader}}#yue-video">↑ Music &amp; Video <span lang="zh-Hant">詞曲與影片</span></a></nav>
+<div class="reader-head" aria-label="Reading controls">
+<div>
+<div class="eyebrow">Complete reading edition</div>
+<h2>Read the rhapsody</h2>
+</div>
+<div aria-label="Reading view" class="toggle" role="group">
+<button aria-pressed="true" class="active" data-mode="both" type="button">Both</button><button aria-pressed="false" data-mode="chinese" type="button" lang="zh-Hant" aria-label="原文 (Classical Chinese)">原文</button><button aria-pressed="false" data-mode="english" type="button">English</button>
+<button aria-pressed="false" data-mode="modern" type="button" lang="zh-Hant" aria-label="白話 (Modern Chinese)">白話</button>
+<button aria-pressed="false" data-mode="chinese-parallel" type="button" lang="zh-Hant" aria-label="原文 ＋ 白話 (Classical and Modern Chinese)">原文 ＋ 白話</button>
+</div>
+<button aria-pressed="true" class="annotation-toggle" id="yue-annotation-toggle" type="button">Annotations: on</button><!-- pronunciation-controls --><div class="parallel-labels">
+<span lang="zh-Hant">中文原文</span><span class="english-label">English translation</span><span class="modern-label" lang="zh-Hant">白話譯文</span>
+</div>
+</div>
+<p class="annotation-guide">Select any subtly underlined phrase to explore its historical source, literary echo, or Buddhist meaning.</p>
+<div class="yue-text-heading">
+<h3>東都越王賦</h3>
+<p>Rhapsody on the Prince of Yue</p>
+<p class="modern-edition-title"><span lang="zh-Hant">白話譯文</span> · Modern Chinese Translation</p>
+<span>Katherine Liang</span>
+</div>
+<div class="passage" id="yue-passage-1">
+<div class="chinese" lang="zh-Hant"><span class="passage-language" aria-hidden="true">原文</span><p><a aria-controls="yue-note-1" aria-expanded="false" class="annotation" data-note="yue-note-1" title="閱讀典故與史料註釋" role="button" href="#yue-note-1">皇泰既終</a>，隋祚雲歇。余過東都，涉彼洛川。<a aria-controls="yue-note-2" aria-expanded="false" class="annotation" data-note="yue-note-2" title="閱讀典故與史料註釋" role="button" href="#yue-note-2">日既西傾</a>，<a aria-controls="yue-note-3" aria-expanded="false" class="annotation" data-note="yue-note-3" title="閱讀典故與史料註釋" role="button" href="#yue-note-3">馬瘏僕痡</a>。爾乃<a aria-controls="yue-note-4" aria-expanded="false" class="annotation" data-note="yue-note-4" title="閱讀典故與史料註釋" role="button" href="#yue-note-4">稅駕乎伊闕</a>，弭節乎天津。<a aria-controls="yue-note-5" aria-expanded="false" class="annotation" data-note="yue-note-5" title="閱讀典故與史料註釋" role="button" href="#yue-note-5">容與乎清流</a>，延佇乎故宮。見<a aria-controls="yue-note-6" aria-expanded="false" class="annotation" data-note="yue-note-6" title="閱讀典故與史料註釋" role="button" href="#yue-note-6">綠苔之生閣，感芳塵之凝榭</a>，恍若睹夫越王之遺儀也。</p></div>
+<div class="modern" lang="zh-Hant">
+<span class="passage-language" aria-hidden="true">白話譯文</span>
+<p>皇泰年間已經結束，隋朝的國運也隨之消逝。我途經昔日的東都，渡過洛水。此時夕陽西斜，馬匹與隨從都已疲憊不堪。於是我在伊闕停駐，又在天津橋稍作休息。我悠然徘徊於清澈的流水之畔，久久佇立在昔日的宮殿前。看見樓閣上已長滿青苔，感念臺榭間彷彿仍留存著往日的繁華氣息，恍惚之中，似乎看見了越王昔日的風姿。</p>
+</div>
+<div class="english" lang="en">
+<p><a aria-controls="yue-note-1" aria-expanded="false" class="annotation" data-note="yue-note-1" title="Read source annotation" role="button" href="#yue-note-1">The reign of Huangtai had ended</a>, and the fortunes of the House of Sui were no more.</p>
+<p>Riding through the Eastern Capital, I crossed the waters of the Luo <a aria-controls="yue-note-2" aria-expanded="false" class="annotation" data-note="yue-note-2" title="Read source annotation" role="button" href="#yue-note-2">as the sun leaned westward</a>, and <a aria-controls="yue-note-3" aria-expanded="false" class="annotation" data-note="yue-note-3" title="Read source annotation" role="button" href="#yue-note-3">both my horse and my attendant had grown weary</a> of the journey. <a aria-controls="yue-note-4" aria-expanded="false" class="annotation" data-note="yue-note-4" title="Read source annotation" role="button" href="#yue-note-4">I dismounted at Yique</a> and rested awhile at Tianjin.</p>
+<p><a aria-controls="yue-note-5" aria-expanded="false" class="annotation" data-note="yue-note-5" title="Read source annotation" role="button" href="#yue-note-5">I lingered beside the clear waters</a> and stood long before the deserted palaces. There, amid <a aria-controls="yue-note-6" aria-expanded="false" class="annotation" data-note="yue-note-6" title="Read source annotation" role="button" href="#yue-note-6">the moss-grown pavilions and the terraces still fragrant</a> with the memory of departed splendour, I seemed for a moment to behold the Prince of Yue himself, in all the grace of his vanished youth.</p>
+</div>
+<div class="yue-annotations">
+<aside aria-label="Historical context 皇泰既終" class="annotation-note yue-note" hidden="" id="yue-note-1" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Historical context</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-1" type="button">×</button>
+</div>
+<strong lang="zh-Hant">皇泰既終</strong><p>Huangtai was Yang Tong’s reign title, proclaimed after the death of his grandfather in 618. His abdication in 619 ended the Sui court at Luoyang.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside><aside aria-label="Direct literary echo 日既西傾" class="annotation-note yue-note" hidden="" id="yue-note-2" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Direct literary echo</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-2" type="button">×</button>
+</div>
+<strong lang="zh-Hant">日既西傾</strong><p>The journey beside the Luo follows Cao Zhi’s opening in the Rhapsody on the Goddess of the Luo River, including the setting sun, weary travellers and a vision by the water.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E6%B4%9B%E7%A5%9E%E8%B3%A6" rel="noopener noreferrer" target="_blank">曹植《洛神賦》 ↗</a></div></aside><aside aria-label="Direct literary echo 馬瘏僕痡" class="annotation-note yue-note" hidden="" id="yue-note-3" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Direct literary echo</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-3" type="button">×</button>
+</div>
+<strong lang="zh-Hant">馬瘏僕痡</strong><p>The final stanza of Juan Er describes an exhausted horse and servant: 我馬瘏矣，我僕痡矣. The four-character phrase compresses the two clauses.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E8%A9%A9%E7%B6%93/%E5%8D%B7%E8%80%B3" rel="noopener noreferrer" target="_blank">《詩經・周南・卷耳》 ↗</a></div></aside><aside aria-label="Literary echo &amp; geography 稅駕乎伊闕" class="annotation-note yue-note" hidden="" id="yue-note-4" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Literary echo &amp; geography</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-4" type="button">×</button>
+</div>
+<strong lang="zh-Hant">稅駕乎伊闕</strong><p>Yique is the Longmen gorge south of Luoyang. Cao Zhi names Yique and uses the same formula 稅駕乎 to describe halting his journey. Tianjin is a Luoyang crossing, not the modern city of Tianjin.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E6%B4%9B%E7%A5%9E%E8%B3%A6" rel="noopener noreferrer" target="_blank">曹植《洛神賦》 ↗</a></div></aside><aside aria-label="Literary echo 容與乎清流" class="annotation-note yue-note" hidden="" id="yue-note-5" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Literary echo</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-5" type="button">×</button>
+</div>
+<strong lang="zh-Hant">容與乎清流</strong><p>The leisurely movement and encounter beside the Luo recall the narrative setting of Cao Zhi’s 洛神賦. The figure glimpsed here is the prince rather than the goddess.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E6%B4%9B%E7%A5%9E%E8%B3%A6" rel="noopener noreferrer" target="_blank">曹植《洛神賦》 ↗</a></div></aside><aside aria-label="Direct literary echo 綠苔之生閣，感芳塵之凝榭" class="annotation-note yue-note" hidden="" id="yue-note-6" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Direct literary echo</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-6" type="button">×</button>
+</div>
+<strong lang="zh-Hant">綠苔之生閣，感芳塵之凝榭</strong><p>Xie Zhuang’s 月賦 begins with mourning and neglected chambers: 綠苔生閣，芳塵凝榭. The altered phrasing transfers its atmosphere of bereavement to the former Sui palace.</p>
+<div class="yue-note-links"><a href="https://digitalarchive.npm.gov.tw/Collection/Detail/29607?dep=P" rel="noopener noreferrer" target="_blank">謝莊《月賦》 · 國立故宮博物院藏祝允明書本 ↗</a></div></aside>
+</div>
+</div>
+<div class="passage" id="yue-passage-2">
+<div class="chinese" lang="zh-Hant"><span class="passage-language" aria-hidden="true">原文</span><p><a aria-controls="yue-note-7" aria-expanded="false" class="annotation" data-note="yue-note-7" title="閱讀典故與史料註釋" role="button" href="#yue-note-7">越王諱侗，字仁謹，美姿儀，性寬厚</a>。</p></div>
+<div class="modern" lang="zh-Hant">
+<span class="passage-language" aria-hidden="true">白話譯文</span>
+<p>越王名侗，字仁謹，容貌俊美，性情寬厚。</p>
+</div>
+<div class="english" lang="en"><p><a aria-controls="yue-note-7" aria-expanded="false" class="annotation" data-note="yue-note-7" title="Read source annotation" role="button" href="#yue-note-7">His given name was Tong, his courtesy name Renjin. He was fair of countenance and generous of heart.</a></p></div>
+<div class="yue-annotations"><aside aria-label="Historical quotation 越王諱侗，字仁謹，美姿儀，性寬厚" class="annotation-note yue-note" hidden="" id="yue-note-7" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Historical quotation</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-7" type="button">×</button>
+</div>
+<strong lang="zh-Hant">越王諱侗，字仁謹，美姿儀，性寬厚</strong><p>The prince’s biography explicitly records his courtesy name, fine appearance and generous disposition. This is the historical foundation for the portrait; the following detailed physical descriptions are literary reconstruction.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside></div>
+</div>
+<div class="passage" id="yue-passage-3">
+<div class="chinese" lang="zh-Hant"><span class="passage-language" aria-hidden="true">原文</span><p>其為儀也，<a aria-controls="yue-note-8" aria-expanded="false" class="annotation" data-note="yue-note-8" title="閱讀典故與史料註釋" role="button" href="#yue-note-8">皎若秋月之出雲</a>，溫若春風之拂蘭。<a aria-controls="yue-note-9" aria-expanded="false" class="annotation" data-note="yue-note-9" title="閱讀典故與史料註釋" role="button" href="#yue-note-9">遠而望之</a>，<a aria-controls="yue-note-10" aria-expanded="false" class="annotation" data-note="yue-note-10" title="閱讀典故與史料註釋" role="button" href="#yue-note-10">朗若日月之入懷</a>；迫而察之，粲若明珠之映人。<a aria-controls="yue-note-11" aria-expanded="false" class="annotation" data-note="yue-note-11" title="閱讀典故與史料註釋" role="button" href="#yue-note-11">修眉揚其清秀，明眸含其清光</a>。玄髮如漆，玉顏有輝。頎而長兮，穆而清兮。<a aria-controls="yue-note-12" aria-expanded="false" class="annotation" data-note="yue-note-12" title="閱讀典故與史料註釋" role="button" href="#yue-note-12">風姿特秀，爽朗清舉</a>。</p></div>
+<div class="modern" lang="zh-Hant">
+<span class="passage-language" aria-hidden="true">白話譯文</span>
+<p>他的風姿，皎潔如浮雲散去後的秋月，溫潤如春風吹拂下的蘭草。遠遠望去，他的光彩如日月映入懷中；走近細看，又如璀璨的明珠映照在人們面前。他修長的眉毛清秀舒展，明亮的雙眸蘊含著清澈的光彩。烏黑的頭髮如漆般光亮，白玉般的面容煥發著光華。他身姿修長，神情莊重而清雅，風姿格外出眾，氣度爽朗而超俗。</p>
+</div>
+<div class="english" lang="en">
+<p>He was <a aria-controls="yue-note-8" aria-expanded="false" class="annotation" data-note="yue-note-8" title="Read source annotation" role="button" href="#yue-note-8">bright as the autumn moon when clouds divide</a>, and soft as the breath of spring upon the orchids. <a aria-controls="yue-note-10" aria-expanded="false" class="annotation" data-note="yue-note-10" title="Read source annotation" role="button" href="#yue-note-10">There was a radiance about him</a> which could be <a aria-controls="yue-note-9" aria-expanded="false" class="annotation" data-note="yue-note-9" title="Read source annotation" role="button" href="#yue-note-9">felt even from afar</a>; yet the nearer one drew, the more beautiful he seemed, as though the light of some precious pearl had fallen upon one's very countenance.</p>
+<p><a aria-controls="yue-note-11" aria-expanded="false" class="annotation" data-note="yue-note-11" title="Read source annotation" role="button" href="#yue-note-11">His brows were finely drawn, and his eyes possessed a singular clarity and lustre</a>. His dark hair was glossy as lacquer, and his fair countenance seemed illuminated by a light of its own. He stood tall and serene, his spirit unclouded, <a aria-controls="yue-note-12" aria-expanded="false" class="annotation" data-note="yue-note-12" title="Read source annotation" role="button" href="#yue-note-12">his bearing set apart from the common world</a>.</p>
+</div>
+<div class="yue-annotations">
+<aside aria-label="Literary parallel 皎若秋月之出雲" class="annotation-note yue-note" hidden="" id="yue-note-8" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Literary parallel</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-8" type="button">×</button>
+</div>
+<strong lang="zh-Hant">皎若秋月之出雲</strong><p>The luminous comparison recalls both Song Yu’s goddess, whose appearance is likened to the bright moon, and Cao Zhi’s cloud-and-moon imagery. This is a poetic comparison, not a historical description.</p>
+<div class="yue-note-links">
+<a href="https://zh.wikisource.org/zh/%E7%A5%9E%E5%A5%B3%E8%B3%A6_(%E5%AE%8B%E7%8E%89)" rel="noopener noreferrer" target="_blank">宋玉《神女賦》 ↗</a><a href="https://zh.wikisource.org/wiki/%E6%B4%9B%E7%A5%9E%E8%B3%A6" rel="noopener noreferrer" target="_blank">曹植《洛神賦》 ↗</a>
+</div></aside><aside aria-label="Direct literary echo 遠而望之" class="annotation-note yue-note" hidden="" id="yue-note-9" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Direct literary echo</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-9" type="button">×</button>
+</div>
+<strong lang="zh-Hant">遠而望之</strong><p>The paired clauses 遠而望之 and 迫而察之 follow the descriptive structure of 洛神賦, where beauty is observed at a distance and then close at hand.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E6%B4%9B%E7%A5%9E%E8%B3%A6" rel="noopener noreferrer" target="_blank">曹植《洛神賦》 ↗</a></div></aside><aside aria-label="Direct literary echo 朗若日月之入懷" class="annotation-note yue-note" hidden="" id="yue-note-10" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Direct literary echo</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-10" type="button">×</button>
+</div>
+<strong lang="zh-Hant">朗若日月之入懷</strong><p>In 世說新語, Xiahou Xuan is likened to the sun and moon entering one’s embrace. The image adapts an established ideal of distinguished male presence.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E4%B8%96%E8%AA%AA%E6%96%B0%E8%AA%9E/%E5%AE%B9%E6%AD%A2" rel="noopener noreferrer" target="_blank">《世說新語・容止》 ↗</a></div></aside><aside aria-label="Literary echo 修眉揚其清秀，明眸含其清光" class="annotation-note yue-note" hidden="" id="yue-note-11" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Literary echo</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-11" type="button">×</button>
+</div>
+<strong lang="zh-Hant">修眉揚其清秀，明眸含其清光</strong><p>The brows and brilliant eyes evoke the descriptive language of 神女賦 and 洛神賦. Neither surviving biographical notice establishes these specific features of Yang Tong.</p>
+<div class="yue-note-links">
+<a href="https://zh.wikisource.org/zh/%E7%A5%9E%E5%A5%B3%E8%B3%A6_(%E5%AE%8B%E7%8E%89)" rel="noopener noreferrer" target="_blank">宋玉《神女賦》 ↗</a><a href="https://zh.wikisource.org/wiki/%E6%B4%9B%E7%A5%9E%E8%B3%A6" rel="noopener noreferrer" target="_blank">曹植《洛神賦》 ↗</a>
+</div></aside><aside aria-label="Direct literary echo 風姿特秀，爽朗清舉" class="annotation-note yue-note" hidden="" id="yue-note-12" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Direct literary echo</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-12" type="button">×</button>
+</div>
+<strong lang="zh-Hant">風姿特秀，爽朗清舉</strong><p>Both expressions are found in the description of Ji Kang in 世說新語・容止. Their use places Yang Tong within the literary tradition of refined and radiant male bearing.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E4%B8%96%E8%AA%AA%E6%96%B0%E8%AA%9E/%E5%AE%B9%E6%AD%A2" rel="noopener noreferrer" target="_blank">《世說新語・容止》 ↗</a></div></aside>
+</div>
+</div>
+<div class="passage" id="yue-passage-4">
+<div class="chinese" lang="zh-Hant"><span class="passage-language" aria-hidden="true">原文</span><p><a aria-controls="yue-note-13" aria-expanded="false" class="annotation" data-note="yue-note-13" title="閱讀典故與史料註釋" role="button" href="#yue-note-13">流盻則神光外發</a>，微笑則春意自生。發言清越，<a aria-controls="yue-note-14" aria-expanded="false" class="annotation" data-note="yue-note-14" title="閱讀典故與史料註釋" role="button" href="#yue-note-14">吐辭芬芳</a>。開襟而若承松風，舉袂而如拂清霜。</p></div>
+<div class="modern" lang="zh-Hant">
+<span class="passage-language" aria-hidden="true">白話譯文</span>
+<p>轉眸顧盼之間，神采自然流露；微微一笑，彷彿春意也隨之而生。他的聲音清亮悅耳，言辭優雅，彷彿連說出的話語都帶著芬芳。衣襟輕展，如迎著松林間的清風；衣袖揚起，彷彿輕拂過潔白的秋霜。</p>
+</div>
+<div class="english" lang="en">
+<p><a aria-controls="yue-note-13" aria-expanded="false" class="annotation" data-note="yue-note-13" title="Read source annotation" role="button" href="#yue-note-13">A luminous grace shone forth from every glance</a>, and where he smiled, the spring itself awoke.</p>
+<p>His voice was clear and pleasing, and there was such elegance in his speech that <a aria-controls="yue-note-14" aria-expanded="false" class="annotation" data-note="yue-note-14" title="Read source annotation" role="button" href="#yue-note-14">his very words seemed to leave a fragrance upon the air</a>. When he opened his robe, it was as though a breeze had passed through the pines; when he raised his sleeve, it seemed to brush against newly fallen frost.</p>
+</div>
+<div class="yue-annotations">
+<aside aria-label="Literary echo 流盻則神光外發" class="annotation-note yue-note" hidden="" id="yue-note-13" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Literary echo</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-13" type="button">×</button>
+</div>
+<strong lang="zh-Hant">流盻則神光外發</strong><p>Cao Zhi associates the goddess’s glance with flowing light and brilliance. Here the effect is adapted to the imagined living presence of the prince.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E6%B4%9B%E7%A5%9E%E8%B3%A6" rel="noopener noreferrer" target="_blank">曹植《洛神賦》 ↗</a></div></aside><aside aria-label="Direct literary echo 吐辭芬芳" class="annotation-note yue-note" hidden="" id="yue-note-14" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Direct literary echo</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-14" type="button">×</button>
+</div>
+<strong lang="zh-Hant">吐辭芬芳</strong><p>Song Yu likens the goddess’s speech to the fragrance of orchids; Cao Zhi similarly associates unspoken words with orchid fragrance. This is a metaphor for eloquence, not a record of the prince’s voice.</p>
+<div class="yue-note-links">
+<a href="https://zh.wikisource.org/zh/%E7%A5%9E%E5%A5%B3%E8%B3%A6_(%E5%AE%8B%E7%8E%89)" rel="noopener noreferrer" target="_blank">宋玉《神女賦》 ↗</a><a href="https://zh.wikisource.org/wiki/%E6%B4%9B%E7%A5%9E%E8%B3%A6" rel="noopener noreferrer" target="_blank">曹植《洛神賦》 ↗</a>
+</div></aside>
+</div>
+</div>
+<div class="passage" id="yue-passage-5">
+<div class="chinese" lang="zh-Hant"><span class="passage-language" aria-hidden="true">原文</span><p><a aria-controls="yue-note-15" aria-expanded="false" class="annotation" data-note="yue-note-15" title="閱讀典故與史料註釋" role="button" href="#yue-note-15">玄冕在首，華琚垂身</a>。<a aria-controls="yue-note-16" aria-expanded="false" class="annotation" data-note="yue-note-16" title="閱讀典故與史料註釋" role="button" href="#yue-note-16">曳絳紗之輕裾兮，履文舄而徐進</a>。衣文錦而不掩其質，<a aria-controls="yue-note-17" aria-expanded="false" class="annotation" data-note="yue-note-17" title="閱讀典故與史料註釋" role="button" href="#yue-note-17">佩琳琅而未奪其光</a>。微風動袂，<a aria-controls="yue-note-18" aria-expanded="false" class="annotation" data-note="yue-note-18" title="閱讀典故與史料註釋" role="button" href="#yue-note-18">環珮相鳴</a>。<a aria-controls="yue-note-19" aria-expanded="false" class="annotation" data-note="yue-note-19" title="閱讀典故與史料註釋" role="button" href="#yue-note-19">立則亭亭若玉樹，行則肅肅若松風</a>。觀其容，則溫然如玉；接其言，則穆然可親。<a aria-controls="yue-note-20" aria-expanded="false" class="annotation" data-note="yue-note-20" title="閱讀典故與史料註釋" role="button" href="#yue-note-20">進退有度，俯仰成儀</a>。姿儀秀徹，性實寬厚。</p></div>
+<div class="modern" lang="zh-Hant">
+<span class="passage-language" aria-hidden="true">白話譯文</span>
+<p>他頭戴玄色禮冠，身上垂掛著華美的玉佩，輕薄的深紅色紗衣曳於身後，足踏精美的繡履，緩步而來。華麗的錦衣掩不住他自身的美質，璀璨的珠玉也無法奪去他的光彩。微風吹動衣袖，腰間的玉佩相互輕觸，發出清脆悅耳的聲音。他靜立時，如玉樹一般挺拔秀美；行走時，又如松林間的清風，莊重而清雅。觀其容貌，溫潤如玉；與他交談，則覺得他端莊而可親。他進退有度，一舉一動皆合乎禮儀。不僅容貌清秀出眾，性情也確實寬厚仁和。</p>
+</div>
+<div class="english" lang="en">
+<p><a aria-controls="yue-note-15" aria-expanded="false" class="annotation" data-note="yue-note-15" title="Read source annotation" role="button" href="#yue-note-15">A dark ceremonial crown rested upon his brow, and pendants of carved jade hung at his waist.</a> <a aria-controls="yue-note-16" aria-expanded="false" class="annotation" data-note="yue-note-16" title="Read source annotation" role="button" href="#yue-note-16">As he advanced in his embroidered court shoes, the light hem of his crimson gauze robe trailed softly behind him.</a></p>
+<p><a aria-controls="yue-note-17" aria-expanded="false" class="annotation" data-note="yue-note-17" title="Read source annotation" role="button" href="#yue-note-17">Neither the richness of his brocades nor the gleam of his jewels could rival his own quiet splendour.</a> When a passing breeze stirred his sleeves, <a aria-controls="yue-note-18" aria-expanded="false" class="annotation" data-note="yue-note-18" title="Read source annotation" role="button" href="#yue-note-18">the jade at his girdle answered with a faint, crystalline music</a>.</p>
+<p><a aria-controls="yue-note-19" aria-expanded="false" class="annotation" data-note="yue-note-19" title="Read source annotation" role="button" href="#yue-note-19">In repose, he had the slender grace of a tree fashioned from jade; in motion, the solemn hush of wind passing through lofty pines.</a> There was a gentle warmth in his countenance, and in his conversation a serene dignity that drew the heart near.</p>
+<p><a aria-controls="yue-note-20" aria-expanded="false" class="annotation" data-note="yue-note-20" title="Read source annotation" role="button" href="#yue-note-20">Measured in every step and composed in every gesture</a>, he was as radiant in person as he was gracious in spirit.</p>
+</div>
+<div class="yue-annotations">
+<aside aria-label="Ritual &amp; literary context 玄冕在首，華琚垂身" class="annotation-note yue-note" hidden="" id="yue-note-15" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Ritual &amp; literary context</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-15" type="button">×</button>
+</div>
+<strong lang="zh-Hant">玄冕在首，華琚垂身</strong><p>The Sui ritual treatise distinguishes crowns and dress by rank and occasion. The term 華琚 also appears in 洛神賦. The ensemble here is a literary portrait, not a documented outfit worn by Yang Tong.</p>
+<div class="yue-note-links">
+<a href="https://zh.wikisource.org/zh-hant/%E9%9A%8B%E6%9B%B8/%E5%8D%B712" rel="noopener noreferrer" target="_blank">《隋書》卷十二 · 禮儀志 ↗</a><a href="https://zh.wikisource.org/wiki/%E6%B4%9B%E7%A5%9E%E8%B3%A6" rel="noopener noreferrer" target="_blank">曹植《洛神賦》 ↗</a>
+</div></aside><aside aria-label="Literary echo &amp; dress 曳絳紗之輕裾兮，履文舄而徐進" class="annotation-note yue-note" hidden="" id="yue-note-16" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Literary echo &amp; dress</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-16" type="button">×</button>
+</div>
+<strong lang="zh-Hant">曳絳紗之輕裾兮，履文舄而徐進</strong><p>The patterned shoes and trailing gauze recall the movement and clothing in 洛神賦. Crimson gauze robes and ceremonial shoes also belong to the vocabulary of historical court dress; exact combinations depended on rank and occasion.</p>
+<div class="yue-note-links">
+<a href="https://zh.wikisource.org/wiki/%E6%B4%9B%E7%A5%9E%E8%B3%A6" rel="noopener noreferrer" target="_blank">曹植《洛神賦》 ↗</a><a href="https://zh.wikisource.org/zh-hant/%E9%9A%8B%E6%9B%B8/%E5%8D%B712" rel="noopener noreferrer" target="_blank">《隋書》卷十二 · 禮儀志 ↗</a>
+</div></aside><aside aria-label="Literary parallel 佩琳琅而未奪其光" class="annotation-note yue-note" hidden="" id="yue-note-17" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Literary parallel</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-17" type="button">×</button>
+</div>
+<strong lang="zh-Hant">佩琳琅而未奪其光</strong><p>Ornate jade pendants and fragrant adornments in 離騷 can express a cultivated moral self. The comparison here is thematic rather than a verbatim quotation.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/zh-hant/%E9%9B%A2%E9%A8%B7" rel="noopener noreferrer" target="_blank">《楚辭・離騷》 ↗</a></div></aside><aside aria-label="Ritual context 環珮相鳴" class="annotation-note yue-note" hidden="" id="yue-note-18" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Ritual context</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-18" type="button">×</button>
+</div>
+<strong lang="zh-Hant">環珮相鳴</strong><p>The 玉藻 chapter of 禮記 connects jade pendants to the measured movements and musical rhythms of a cultivated gentleman. This explains the ritual significance of the sound.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E7%8E%89%E8%97%BB" rel="noopener noreferrer" target="_blank">《禮記・玉藻》 ↗</a></div></aside><aside aria-label="Literary echo 立則亭亭若玉樹，行則肅肅若松風" class="annotation-note yue-note" hidden="" id="yue-note-19" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Literary echo</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-19" type="button">×</button>
+</div>
+<strong lang="zh-Hant">立則亭亭若玉樹，行則肅肅若松風</strong><p>玉樹 recalls the comparison involving Xiahou Xuan; the solemn pine wind recalls Ji Kang in 容止. Both draw on traditional depictions of aristocratic male beauty.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E4%B8%96%E8%AA%AA%E6%96%B0%E8%AA%9E/%E5%AE%B9%E6%AD%A2" rel="noopener noreferrer" target="_blank">《世說新語・容止》 ↗</a></div></aside><aside aria-label="Ritual context 進退有度，俯仰成儀" class="annotation-note yue-note" hidden="" id="yue-note-20" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Ritual context</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-20" type="button">×</button>
+</div>
+<strong lang="zh-Hant">進退有度，俯仰成儀</strong><p>The description emphasizes cultivated movement and decorum, consistent with the ritual ideal of controlled posture and gait in 禮記・玉藻. It is an interpretation, not a biographical quotation.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E7%8E%89%E8%97%BB" rel="noopener noreferrer" target="_blank">《禮記・玉藻》 ↗</a></div></aside>
+</div>
+</div>
+<div class="passage" id="yue-passage-6">
+<div class="chinese" lang="zh-Hant"><span class="passage-language" aria-hidden="true">原文</span><p>承先世之遺烈，<a aria-controls="yue-note-21" aria-expanded="false" class="annotation" data-note="yue-note-21" title="閱讀典故與史料註釋" role="button" href="#yue-note-21">鎮伊洛之名都</a>。顧宗祧而興念，臨黎庶而懷憂。</p></div>
+<div class="modern" lang="zh-Hant">
+<span class="passage-language" aria-hidden="true">白話譯文</span>
+<p>他承繼先祖留下的功業，鎮守伊水與洛水之間的名都。心中惦念著祖先的宗廟與社稷，面對天下百姓，又時常懷有憂念之心。</p>
+</div>
+<div class="english" lang="en"><p>Heir to the glory of his ancestors, <a aria-controls="yue-note-21" aria-expanded="false" class="annotation" data-note="yue-note-21" title="Read source annotation" role="button" href="#yue-note-21">he kept watch over the great capital between the Yi and the Luo</a>, his thoughts ever turned towards the ancestral shrines, and his heart mindful of the welfare of his people.</p></div>
+<div class="yue-annotations"><aside aria-label="Historical reference 鎮伊洛之名都" class="annotation-note yue-note" hidden="" id="yue-note-21" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Historical reference</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-21" type="button">×</button>
+</div>
+<strong lang="zh-Hant">鎮伊洛之名都</strong><p>The biography records that Yang Tong repeatedly remained in charge of the Eastern Capital when his grandfather travelled. The Yi and Luo rivers identify the Luoyang region.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside></div>
+</div>
+<div class="passage" id="yue-passage-7">
+<div class="chinese" lang="zh-Hant"><span class="passage-language" aria-hidden="true">原文</span><p>既而<a aria-controls="yue-note-22" aria-expanded="false" class="annotation" data-note="yue-note-22" title="閱讀典故與史料註釋" role="button" href="#yue-note-22">江都禍發，變起軒陛</a>。<a aria-controls="yue-note-23" aria-expanded="false" class="annotation" data-note="yue-note-23" title="閱讀典故與史料註釋" role="button" href="#yue-note-23">奉諱之日，五情崩隕。攀號荼毒，不能自勝</a>。<a aria-controls="yue-note-24" aria-expanded="false" class="annotation" data-note="yue-note-24" title="閱讀典故與史料註釋" role="button" href="#yue-note-24">瞻天視地，無處容身</a>。然大寶不可久曠，國恥不可弗雪。乃嗣守皇極，<a aria-controls="yue-note-25" aria-expanded="false" class="annotation" data-note="yue-note-25" title="閱讀典故與史料註釋" role="button" href="#yue-note-25">改元皇泰</a>。</p></div>
+<div class="modern" lang="zh-Hant">
+<span class="passage-language" aria-hidden="true">白話譯文</span>
+<p>然而，江都之變突然發生，禍亂竟起於皇帝身側。得知祖父遇難的那一天，他悲痛欲絕，內心彷彿徹底崩塌。他放聲哀哭，悲苦難當，幾乎無法自持。仰望蒼天，俯視大地，只覺天地雖大，卻彷彿再無自己的容身之處。然而，帝位不能長久空懸，國家所蒙受的恥辱也不能不洗雪。於是，他繼承皇位，改元皇泰。</p>
+</div>
+<div class="english" lang="en">
+<p><a aria-controls="yue-note-22" aria-expanded="false" class="annotation" data-note="yue-note-22" title="Read source annotation" role="button" href="#yue-note-22">Then came the catastrophe at Jiangdu</a>; treason struck at the very foot of the throne. <a aria-controls="yue-note-23" aria-expanded="false" class="annotation" data-note="yue-note-23" title="Read source annotation" role="button" href="#yue-note-23">On the day the dreadful tidings reached him</a>, his heart seemed to break within him. He wept and cried out in bitter grief, undone by sorrow, <a aria-controls="yue-note-24" aria-expanded="false" class="annotation" data-note="yue-note-24" title="Read source annotation" role="button" href="#yue-note-24">looking up to heaven and down to earth as though the wide world held no place left for him to stand</a>.</p>
+<p>Yet the throne could not remain vacant, nor could the dishonour done to his house remain unavenged. Thus he ascended the throne and <a aria-controls="yue-note-25" aria-expanded="false" class="annotation" data-note="yue-note-25" title="Read source annotation" role="button" href="#yue-note-25">proclaimed the era of Huangtai</a>.</p>
+</div>
+<div class="yue-annotations">
+<aside aria-label="Historical reference 江都禍發，變起軒陛" class="annotation-note yue-note" hidden="" id="yue-note-22" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Historical reference</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-22" type="button">×</button>
+</div>
+<strong lang="zh-Hant">江都禍發，變起軒陛</strong><p>In 618 the death of Yang Guang at Jiangdu precipitated the enthronement of Yang Tong at the Eastern Capital. His proclamation survives in the Book of Sui.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside><aside aria-label="Direct historical quotation 奉諱之日，五情崩隕。攀號荼毒，不能自勝" class="annotation-note yue-note" hidden="" id="yue-note-23" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Direct historical quotation</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-23" type="button">×</button>
+</div>
+<strong lang="zh-Hant">奉諱之日，五情崩隕。攀號荼毒，不能自勝</strong><p>These are Yang Tong’s own words of grief as preserved in his proclamation against Yuwen Huaji. The rhapsody retains the first-person proclamation’s language within the third-person narrative.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside><aside aria-label="Direct historical quotation 瞻天視地，無處容身" class="annotation-note yue-note" hidden="" id="yue-note-24" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Direct historical quotation</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-24" type="button">×</button>
+</div>
+<strong lang="zh-Hant">瞻天視地，無處容身</strong><p>This expression of anguish likewise comes from the proclamation attributed to Yang Tong in his biography.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside><aside aria-label="Historical reference 改元皇泰" class="annotation-note yue-note" hidden="" id="yue-note-25" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Historical reference</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-25" type="button">×</button>
+</div>
+<strong lang="zh-Hant">改元皇泰</strong><p>The officials at Luoyang elevated Yang Tong and announced the new reign title Huangtai in 618.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside>
+</div>
+</div>
+<div class="passage" id="yue-passage-8">
+<div class="chinese" lang="zh-Hant"><span class="passage-language" aria-hidden="true">原文</span><p><a aria-controls="yue-note-26" aria-expanded="false" class="annotation" data-note="yue-note-26" title="閱讀典故與史料註釋" role="button" href="#yue-note-26">出黼扆而杖旄鉞，釋衰麻而擐甲冑。銜冤誓眾，忍淚治兵</a>。<a aria-controls="yue-note-27" aria-expanded="false" class="annotation" data-note="yue-note-27" title="閱讀典故與史料註釋" role="button" href="#yue-note-27">招懷魏公，委以節度</a>。方欲東討逆黨，克復舊章。</p></div>
+<div class="modern" lang="zh-Hant">
+<span class="passage-language" aria-hidden="true">白話譯文</span>
+<p>他離開御座，執掌征伐之權；脫下粗麻喪服，披上鎧甲，戴起戰盔。他懷著滿腔悲憤向將士誓師，強忍淚水整頓軍隊。他招撫魏公，委以軍事重任，正準備向東討伐叛逆，恢復隋室昔日的制度與秩序。</p>
+</div>
+<div class="english" lang="en"><p><a aria-controls="yue-note-26" aria-expanded="false" class="annotation" data-note="yue-note-26" title="Read source annotation" role="button" href="#yue-note-26">He stepped forth from behind the imperial screen</a> and took up the axe of command; he laid aside his hempen mourning robes and clad himself in mail and helm. Swallowing his grief, he swore an oath before his troops; holding back his tears, he marshalled his armies. <a aria-controls="yue-note-27" aria-expanded="false" class="annotation" data-note="yue-note-27" title="Read source annotation" role="button" href="#yue-note-27">He sought the allegiance of the Duke of Wei</a>, entrusted him with high command, and looked eagerly towards the east, where he hoped to bring the traitors to justice and restore the ancient order of the realm.</p></div>
+<div class="yue-annotations">
+<aside aria-label="Direct historical quotation 出黼扆而杖旄鉞，釋衰麻而擐甲冑。銜冤誓眾，忍淚治兵" class="annotation-note yue-note" hidden="" id="yue-note-26" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Direct historical quotation</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-26" type="button">×</button>
+</div>
+<strong lang="zh-Hant">出黼扆而杖旄鉞，釋衰麻而擐甲冑。銜冤誓眾，忍淚治兵</strong><p>This sequence closely follows the prince’s surviving proclamation. It contrasts ceremonial sovereignty and mourning with the military obligations he announced. It records his stated intentions, not independent proof that he personally led a campaign.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside><aside aria-label="Historical reference 招懷魏公，委以節度" class="annotation-note yue-note" hidden="" id="yue-note-27" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Historical reference</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-27" type="button">×</button>
+</div>
+<strong lang="zh-Hant">招懷魏公，委以節度</strong><p>The Duke of Wei is Li Mi. Yang Tong’s court sought his allegiance and gave him authority to resist Yuwen Huaji.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside>
+</div>
+</div>
+<div class="passage" id="yue-passage-9">
+<div class="chinese" lang="zh-Hant"><span class="passage-language" aria-hidden="true">原文</span><p>豈意<a aria-controls="yue-note-28" aria-expanded="false" class="annotation" data-note="yue-note-28" title="閱讀典故與史料註釋" role="button" href="#yue-note-28">七貴內構</a>，禍生肘腋。<a aria-controls="yue-note-29" aria-expanded="false" class="annotation" data-note="yue-note-29" title="閱讀典故與史料註釋" role="button" href="#yue-note-29">信丹誠於盟誓</a>，竟見欺於權臣。撫神器而無柄，居帝位而孤身。謀匡復而未遂，顧左右而鮮親。</p></div>
+<div class="modern" lang="zh-Hant">
+<span class="passage-language" aria-hidden="true">白話譯文</span>
+<p>誰又能料到，七位權貴竟在朝廷內部相互爭鬥，禍患就生在自己身旁。他曾相信群臣盟誓時所表露的忠誠，最終卻遭到了權臣的欺騙。他雖掌有象徵皇權的神器，卻沒有真正的權力；雖然身居帝位，卻已孤立無援。復興隋室的願望未能實現，環顧身旁，已沒有多少真正親近而可信賴的人。</p>
+</div>
+<div class="english" lang="en">
+<p>Yet who could have foreseen that ruin would come from within his own court? <a aria-controls="yue-note-28" aria-expanded="false" class="annotation" data-note="yue-note-28" title="Read source annotation" role="button" href="#yue-note-28">Discord arose among the seven great ministers</a>, and treachery took root at his side. <a aria-controls="yue-note-29" aria-expanded="false" class="annotation" data-note="yue-note-29" title="Read source annotation" role="button" href="#yue-note-29">He had placed his faith in their solemn oaths</a>, only to find himself betrayed by the very men upon whose fidelity he depended.</p>
+<p>He bore the sacred emblems of sovereignty, yet wielded none of its power; he sat upon the Dragon Throne, yet stood utterly alone.</p>
+<p>His hopes of restoration came to nothing, and when he looked about him, scarcely a faithful soul remained.</p>
+</div>
+<div class="yue-annotations">
+<aside aria-label="Historical reference 七貴內構" class="annotation-note yue-note" hidden="" id="yue-note-28" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Historical reference</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-28" type="button">×</button>
+</div>
+<strong lang="zh-Hant">七貴內構</strong><p>The Seven Eminent Ministers were Duan Da, Wang Shichong, Yuan Wendu, Lu Chu, Huangfu Wuyi, Guo Wenyi and Zhao Changwen. Their factional conflict undermined the young sovereign.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside><aside aria-label="Historical reference 信丹誠於盟誓" class="annotation-note yue-note" hidden="" id="yue-note-29" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Historical reference</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-29" type="button">×</button>
+</div>
+<strong lang="zh-Hant">信丹誠於盟誓</strong><p>The biography records sworn pledges among the ruling ministers and Wang Shichong’s subsequent personal assurance of fidelity to Yang Tong.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside>
+</div>
+</div>
+<div class="passage" id="yue-passage-10">
+<div class="chinese" lang="zh-Hant"><span class="passage-language" aria-hidden="true">原文</span><p>知權柄之旁落，乃<a aria-controls="yue-note-30" aria-expanded="false" class="annotation" data-note="yue-note-30" title="閱讀典故與史料註釋" role="button" href="#yue-note-30">散服玩以周貧乏，結幡花以供空門</a>。託微誠於<a aria-controls="yue-note-31" aria-expanded="false" class="annotation" data-note="yue-note-31" title="閱讀典故與史料註釋" role="button" href="#yue-note-31">福田</a>，冀善果於來世。</p></div>
+<div class="modern" lang="zh-Hant">
+<span class="passage-language" aria-hidden="true">白話譯文</span>
+<p>他知道大權已經旁落，便將自己的衣物與珍寶施捨出去，救濟貧苦之人，又製作幡旗與花朵，供養佛陀。他將自己微薄而虔誠的心意寄託於佛門福田，祈願來世能夠獲得善果。</p>
+</div>
+<div class="english" lang="en"><p>Knowing that power had slipped from his grasp, <a aria-controls="yue-note-30" aria-expanded="false" class="annotation" data-note="yue-note-30" title="Read source annotation" role="button" href="#yue-note-30">he gave away his robes and treasures to relieve the poor</a>, and fashioned banners and flowers of silk as offerings to the Buddha. Entrusting his humble devotion to the <a aria-controls="yue-note-31" aria-expanded="false" class="annotation" data-note="yue-note-31" title="Read source annotation" role="button" href="#yue-note-31">field of merit</a>, he prayed for a gentler harvest in the life to come.</p></div>
+<div class="yue-annotations">
+<aside aria-label="Historical reference 散服玩以周貧乏，結幡花以供空門" class="annotation-note yue-note" hidden="" id="yue-note-30" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Historical reference</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-30" type="button">×</button>
+</div>
+<strong lang="zh-Hant">散服玩以周貧乏，結幡花以供空門</strong><p>The Comprehensive Mirror records that the powerless ruler commissioned banners and flowers from palace textiles and had monks distribute his possessions to the needy in the hope of merit.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/zh/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7187" rel="noopener noreferrer" target="_blank">《資治通鑑》卷一百八十七 · 唐紀三 ↗</a></div></aside><aside aria-label="Buddhist terminology 福田" class="annotation-note yue-note" hidden="" id="yue-note-31" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Buddhist terminology</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-31" type="button">×</button>
+</div>
+<strong lang="zh-Hant">福田</strong><p>A field of merit is an object or recipient of meritorious action, especially gifts to the Buddhist community. The agricultural metaphor links virtuous deeds to their future fruits. The historical account records his desire to obtain merit.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/zh/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7187" rel="noopener noreferrer" target="_blank">《資治通鑑》卷一百八十七 · 唐紀三 ↗</a></div></aside>
+</div>
+</div>
+<div class="passage" id="yue-passage-11">
+<div class="chinese" lang="zh-Hant"><span class="passage-language" aria-hidden="true">原文</span><p>爾乃雲翳白日，塵昏紫微。<a aria-controls="yue-note-32" aria-expanded="false" class="annotation" data-note="yue-note-32" title="閱讀典故與史料註釋" role="button" href="#yue-note-32">舊臣勸禪，妄稱曆數</a>。帝乃斂容正色，抗聲而辭。<br>其言曰：<br>「<a aria-controls="yue-note-33" aria-expanded="false" class="annotation" data-note="yue-note-33" title="閱讀典故與史料註釋" role="button" href="#yue-note-33">天下者，高祖之天下；東都者，世祖之東都</a>。若隋德未衰，此言不可發；必天命有改，亦何論於禪讓？公等或先朝舊臣，績宣上代；或勤王立節，身服軒冕。忽有斯言，朕復當何所望！」</p></div>
+<div class="modern" lang="zh-Hant">
+<span class="passage-language" aria-hidden="true">白話譯文</span>
+<p>此時，烏雲遮蔽了日光，塵埃掩去了帝王宮闕的光華。昔日侍奉隋室的臣子，如今竟勸他交出皇位，妄稱天命已經轉移。少年皇帝於是收斂神情，神色莊重而嚴正，提高聲音反駁道：</p>
+<p>「這天下是我曾祖父的天下，東都是我祖父的東都。倘若隋室的德運尚未衰盡，你們便不應當說出這樣的話；倘若天命果真已經改變，又何必再談什麼禪讓？你們之中，有些人是先朝的舊臣，曾在先帝在位時建立功勳；有些人則因忠心護衛皇室、堅守臣節，才獲得今日的地位與榮耀。如今竟突然說出這樣的話，我還能有什麼指望呢！」</p>
+</div>
+<div class="english" lang="en">
+<p>Then dark clouds obscured the splendour of the sun, and dust dimmed the Purple Palace. The ministers who had once served his house <a aria-controls="yue-note-32" aria-expanded="false" class="annotation" data-note="yue-note-32" title="Read source annotation" role="button" href="#yue-note-32">now pressed him to abdicate</a>, presuming to speak in the name of Heaven.</p>
+<p>His countenance grew grave; his gaze was stern and unyielding. And in a clear, ringing voice, the young emperor answered them:</p>
+<p>“<a aria-controls="yue-note-33" aria-expanded="false" class="annotation" data-note="yue-note-33" title="Read source annotation" role="button" href="#yue-note-33">The empire belongs to my great-grandfather, and the Eastern Capital to my grandfather.</a> If the virtue of Sui has not yet declined, such words should never have been spoken. But if Heaven has indeed ordained a change, what need is there to speak of abdication?</p>
+<p>Some of you served the sovereigns who came before me and distinguished yourselves in their reigns. Others earned your honours through your faithful service to the imperial house.</p>
+<p>And now that I hear such words from your own lips, what hope can I have left?”</p>
+</div>
+<div class="yue-annotations">
+<aside aria-label="Historical reference 舊臣勸禪，妄稱曆數" class="annotation-note yue-note" hidden="" id="yue-note-32" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Historical reference</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-32" type="button">×</button>
+</div>
+<strong lang="zh-Hant">舊臣勸禪，妄稱曆數</strong><p>Wang Shichong’s supporters invoked Heaven’s mandate and the ancient ideal of voluntary abdication to press Yang Tong to yield the throne.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside><aside aria-label="Direct historical quotation 天下者，高祖之天下；東都者，世祖之東都" class="annotation-note yue-note" hidden="" id="yue-note-33" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Direct historical quotation</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-33" type="button">×</button>
+</div>
+<strong lang="zh-Hant">天下者，高祖之天下；東都者，世祖之東都</strong><p>The entire ensuing rebuke closely follows the speech recorded in the biography. Gaozu is Yang Jian, the founder of Sui; Shizu is Yang Guang, Yang Tong’s grandfather.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside>
+</div>
+</div>
+<div class="passage" id="yue-passage-12">
+<div class="chinese" lang="zh-Hant"><span class="passage-language" aria-hidden="true">原文</span><p>於是<a aria-controls="yue-note-34" aria-expanded="false" class="annotation" data-note="yue-note-34" title="閱讀典故與史料註釋" role="button" href="#yue-note-34">神色懍然</a>，清霜振於軒陛。群臣懾其顏色，左右失其常儀。既而罷朝入內，<a aria-controls="yue-note-35" aria-expanded="false" class="annotation" data-note="yue-note-35" title="閱讀典故與史料註釋" role="button" href="#yue-note-35">對慈親而涕垂</a>。<a aria-controls="yue-note-36" aria-expanded="false" class="annotation" data-note="yue-note-36" title="閱讀典故與史料註釋" role="button" href="#yue-note-36">遂迫禪於權臣</a>，乃見幽於別殿。宗廟失其所主，宮闈絕其朝見。</p></div>
+<div class="modern" lang="zh-Hant">
+<span class="passage-language" aria-hidden="true">白話譯文</span>
+<p>他的神色凜然，彷彿一陣寒霜驟然席捲宮殿的臺階。群臣見到他的神情，無不心生畏懼，連身旁的侍從也失去了平日的從容。然而，退朝回到內宮之後，他卻在慈母面前流下了眼淚。最終，他被權臣逼迫交出皇位，幽禁於另一處宮殿。祖先的宗廟失去了原來的君主，他也再不能像從前那樣前去拜見母親。</p>
+</div>
+<div class="english" lang="en">
+<p><a aria-controls="yue-note-34" aria-expanded="false" class="annotation" data-note="yue-note-34" title="Read source annotation" role="button" href="#yue-note-34">There was such dignity in his countenance</a> that it seemed as though a sudden frost had swept across the palace steps. The assembled ministers quailed beneath his gaze, and his attendants lost their accustomed composure.</p>
+<p>Yet when the audience ended and he withdrew into the inner chambers, <a aria-controls="yue-note-35" aria-expanded="false" class="annotation" data-note="yue-note-35" title="Read source annotation" role="button" href="#yue-note-35">he stood before his mother and wept</a>.</p>
+<p><a aria-controls="yue-note-36" aria-expanded="false" class="annotation" data-note="yue-note-36" title="Read source annotation" role="button" href="#yue-note-36">Forced at last to yield his throne to the usurper</a>, he was confined within a separate palace. The ancestral temples were left without their sovereign, and the visits he had once paid his mother came to an end.</p>
+</div>
+<div class="yue-annotations">
+<aside aria-label="Historical quotation &amp; literary elaboration 神色懍然" class="annotation-note yue-note" hidden="" id="yue-note-34" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Historical quotation &amp; literary elaboration</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-34" type="button">×</button>
+</div>
+<strong lang="zh-Hant">神色懍然</strong><p>The biography describes his stern expression and the attendants’ fearful response. The sudden frost is a poetic amplification of that scene.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside><aside aria-label="Historical reference 對慈親而涕垂" class="annotation-note yue-note" hidden="" id="yue-note-35" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Historical reference</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-35" type="button">×</button>
+</div>
+<strong lang="zh-Hant">對慈親而涕垂</strong><p>After withdrawing from court, Yang Tong cried before his mother, Lady Liu, whom he had elevated as empress dowager.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside><aside aria-label="Historical reference 遂迫禪於權臣" class="annotation-note yue-note" hidden="" id="yue-note-36" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Historical reference</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-36" type="button">×</button>
+</div>
+<strong lang="zh-Hant">遂迫禪於權臣</strong><p>Yang Tong was compelled to abdicate to Wang Shichong in 619 and was confined in the palace.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside>
+</div>
+</div>
+<div class="passage" id="yue-passage-13">
+<div class="chinese" lang="zh-Hant"><span class="passage-language" aria-hidden="true">原文</span><p>若夫<a aria-controls="yue-note-37" aria-expanded="false" class="annotation" data-note="yue-note-37" title="閱讀典故與史料註釋" role="button" href="#yue-note-37">幽於含涼</a>，寂殿夜長。妙舞既歇，清縣久弛。朱戶深扃，玉階凝露。<a aria-controls="yue-note-38" aria-expanded="false" class="annotation" data-note="yue-note-38" title="閱讀典故與史料註釋" role="button" href="#yue-note-38">素月流天</a>，孤燈照壁。風入羅帷，露沾衣裾。</p></div>
+<div class="modern" lang="zh-Hant">
+<span class="passage-language" aria-hidden="true">白話譯文</span>
+<p>被幽禁於含涼殿的日子裡，寂寥宮殿中的長夜是如此漫長。昔日優美的舞蹈早已停止，懸掛著的鐘磬也已沉寂許久。朱紅色的宮門緊緊關閉，冰涼的露水凝結在玉石臺階上。皎潔的月亮緩緩移過夜空，只有一盞孤燈照著牆壁。夜風吹入輕薄的絲帛帷帳，露水沾濕了他的衣裾。</p>
+</div>
+<div class="english" lang="en">
+<p>Long were the nights in the <a aria-controls="yue-note-37" aria-expanded="false" class="annotation" data-note="yue-note-37" title="Read source annotation" role="button" href="#yue-note-37">Hall of Coolness</a>. The graceful dances had ceased, and the bells and chimes that had once filled the halls with music now hung silent. Vermilion doors stood tightly barred; dew gathered cold upon the jade steps.</p>
+<p><a aria-controls="yue-note-38" aria-expanded="false" class="annotation" data-note="yue-note-38" title="Read source annotation" role="button" href="#yue-note-38">A pale moon drifted across the sky</a>, while a single lamp cast its light upon the wall. The night wind slipped through the silken curtains, and the damp chill clung to the hem of his robe.</p>
+</div>
+<div class="yue-annotations">
+<aside aria-label="Historical setting 幽於含涼" class="annotation-note yue-note" hidden="" id="yue-note-37" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Historical setting</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-37" type="button">×</button>
+</div>
+<strong lang="zh-Hant">幽於含涼</strong><p>Hanliang Hall is named in the biography as the place of his confinement. The following silence, closed doors and night scene are imaginative literary reconstruction.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside><aside aria-label="Direct literary echo 素月流天" class="annotation-note yue-note" hidden="" id="yue-note-38" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Direct literary echo</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-38" type="button">×</button>
+</div>
+<strong lang="zh-Hant">素月流天</strong><p>The phrase comes from Xie Zhuang’s 月賦, where the moon and dew belong to a landscape of longing and bereavement.</p>
+<div class="yue-note-links"><a href="https://digitalarchive.npm.gov.tw/Collection/Detail/29607?dep=P" rel="noopener noreferrer" target="_blank">謝莊《月賦》 · 國立故宮博物院藏祝允明書本 ↗</a></div></aside>
+</div>
+</div>
+<div class="passage prayer-passage" id="yue-passage-14">
+<div class="chinese" lang="zh-Hant"><span class="passage-language" aria-hidden="true">原文</span><p>及乎鴆毒既至，大命將傾。<a aria-controls="yue-note-39" aria-expanded="false" class="annotation" data-note="yue-note-39" title="閱讀典故與史料註釋" role="button" href="#yue-note-39">請見慈母而弗許</a>，咫尺慈闈而莫通。於是<a aria-controls="yue-note-40" aria-expanded="false" class="annotation" data-note="yue-note-40" title="閱讀典故與史料註釋" role="button" href="#yue-note-40">布席焚香，稽首禮佛</a>。乃咒曰：<br>「<a aria-controls="yue-note-41" aria-expanded="false" class="annotation" data-note="yue-note-41" title="閱讀典故與史料註釋" role="button" href="#yue-note-41">從今以去，願不生帝王尊貴之家</a>。」</p></div>
+<div class="modern" lang="zh-Hant">
+<span class="passage-language" aria-hidden="true">白話譯文</span>
+<p>終於，毒酒被送到了他的面前，他的生命即將走到盡頭。他請求再見慈母一面，卻未獲允許。母親的居所明明近在咫尺，母子二人卻無法相見。於是，他鋪好席子，點燃香火，叩首向佛禮拜，發下了這樣的誓願：</p>
+<p>「從今以後，願我再也不要出生於尊貴的帝王之家。」</p>
+</div>
+<div class="english" lang="en">
+<p>At last the poisoned cup was brought to him, and his young life drew to its close. <a aria-controls="yue-note-39" aria-expanded="false" class="annotation" data-note="yue-note-39" title="Read source annotation" role="button" href="#yue-note-39">He begged to see his mother one last time, but was refused.</a> So little distance lay between them, and yet they were parted as though by an impassable gulf.</p>
+<p><a aria-controls="yue-note-40" aria-expanded="false" class="annotation" data-note="yue-note-40" title="Read source annotation" role="button" href="#yue-note-40">He spread a mat, kindled incense</a>, and bowed himself to the earth before the Buddha, uttering this prayer:</p>
+<p><em>“<a aria-controls="yue-note-41" aria-expanded="false" class="annotation" data-note="yue-note-41" title="Read source annotation" role="button" href="#yue-note-41">From this day forth, through every life to come, may I never again be born into the house of emperors.</a>”</em></p>
+</div>
+<div class="yue-annotations">
+<aside aria-label="Historical reference 請見慈母而弗許" class="annotation-note yue-note" hidden="" id="yue-note-39" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Historical reference</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-39" type="button">×</button>
+</div>
+<strong lang="zh-Hant">請見慈母而弗許</strong><p>The biography records that the prince asked to see his mother before his death and was denied permission.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside><aside aria-label="Historical reference 布席焚香，稽首禮佛" class="annotation-note yue-note" hidden="" id="yue-note-40" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Historical reference</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-40" type="button">×</button>
+</div>
+<strong lang="zh-Hant">布席焚香，稽首禮佛</strong><p>His final acts of laying out a mat, burning incense and worshipping the Buddha are recorded in the biography. The added bowing language evokes Buddhist devotion.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside><aside aria-label="Direct historical quotation 從今以去，願不生帝王尊貴之家" class="annotation-note yue-note" hidden="" id="yue-note-41" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Direct historical quotation</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-41" type="button">×</button>
+</div>
+<strong lang="zh-Hant">從今以去，願不生帝王尊貴之家</strong><p>The Book of Sui preserves this final prayer. The English translation expresses its Buddhist implication of future lives; that phrase is interpretive rather than a separate clause in the historical Chinese.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside>
+</div>
+</div>
+<figure class="yue-interlude"><img alt="Artistic reconstruction of Yang Tong with eyes closed amid spring blossoms" decoding="async" loading="lazy" src="{{asset}}portraits/yang-tong-interlude.webp" srcset="{{asset}}portraits/yang-tong-interlude-560.webp 560w, {{asset}}portraits/yang-tong-interlude.webp 1280w" sizes="(max-width: 800px) 90vw, 760px" width="1280" height="720"></figure><div class="passage prayer-passage" id="yue-passage-15">
+<div class="chinese" lang="zh-Hant"><span class="passage-language" aria-hidden="true">原文</span>
+<p>昔者<a aria-controls="yue-note-42" aria-expanded="false" class="annotation" data-note="yue-note-42" title="閱讀典故與史料註釋" role="button" href="#yue-note-42">世祖受菩薩戒</a>，嘗發弘誓曰：</p>
+<p>「<a aria-controls="yue-note-43" aria-expanded="false" class="annotation" data-note="yue-note-43" title="閱讀典故與史料註釋" role="button" href="#yue-note-43">生生世世，還生佛家</a>。<br>如<a aria-controls="yue-note-44" aria-expanded="false" class="annotation" data-note="yue-note-44" title="閱讀典故與史料註釋" role="button" href="#yue-note-44">日月燈明之八王子</a>，如<a aria-controls="yue-note-45" aria-expanded="false" class="annotation" data-note="yue-note-45" title="閱讀典故與史料註釋" role="button" href="#yue-note-45">大通智勝十六沙彌</a>。<br><a aria-controls="yue-note-46" aria-expanded="false" class="annotation" data-note="yue-note-46" title="閱讀典故與史料註釋" role="button" href="#yue-note-46">眷屬因緣，法成等侶；俱出有流，到無為地</a>。」</p>
+</div>
+<div class="modern" lang="zh-Hant">
+<span class="passage-language" aria-hidden="true">白話譯文</span>
+<p>昔日，他的祖父隋世祖楊廣受持菩薩戒時，曾經發下宏大的誓願：</p>
+<p>「願生生世世，都能再生於佛陀之家。如同日月燈明佛的八位王子，又如大通智勝佛的十六位沙彌。願我們因骨肉親情而結下的因緣，成為平等共修佛法的法緣；願我們一同超脫生死輪迴，抵達不生不滅的清淨境界。」</p>
+</div>
+<div class="english" lang="en">
+<p>In former years, <a aria-controls="yue-note-42" aria-expanded="false" class="annotation" data-note="yue-note-42" title="Read source annotation" role="button" href="#yue-note-42">his grandfather, Emperor Shizu of Sui (Yang Guang), had received the Bodhisattva precepts</a> and uttered this great vow:</p>
+<p><em>“<a aria-controls="yue-note-43" aria-expanded="false" class="annotation" data-note="yue-note-43" title="Read source annotation" role="button" href="#yue-note-43">Life after life, age after age, may we be born again into the family of the Buddha</a>, like <a aria-controls="yue-note-44" aria-expanded="false" class="annotation" data-note="yue-note-44" title="Read source annotation" role="button" href="#yue-note-44">the eight princes of the Buddha Sun Moon Bright</a> and <a aria-controls="yue-note-45" aria-expanded="false" class="annotation" data-note="yue-note-45" title="Read source annotation" role="button" href="#yue-note-45">the sixteen novices of the Buddha Great Universal Wisdom Excellence</a>.</em></p>
+<p><em><a aria-controls="yue-note-46" aria-expanded="false" class="annotation" data-note="yue-note-46" title="Read source annotation" role="button" href="#yue-note-46">May the ties that bind us as kindred unite us as equals in the Dharma</a>; and may we pass together beyond the stream of birth and death to the stillness of the unconditioned shore.”</em></p>
+</div>
+<div class="yue-annotations">
+<aside aria-label="Historical &amp; Buddhist reference 世祖受菩薩戒" class="annotation-note yue-note" hidden="" id="yue-note-42" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Historical &amp; Buddhist reference</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-42" type="button">×</button>
+</div>
+<strong lang="zh-Hant">世祖受菩薩戒</strong><p>Yang Guang’s vow is preserved in <cite>The Hundred Records of the Temple of National Purity</cite> (《國清百錄》), in the petition he made as Prince of Jin when receiving the Bodhisattva precepts in 591. The document identifies him by name.</p>
+<div class="yue-note-links"><a href="https://hermit.place/zh-TW/canon/t/t46n1934/juan-02/" rel="noopener noreferrer" target="_blank">《國清百錄》卷二 · 王受菩薩戒疏第二十六（T1934） ↗</a></div></aside><aside aria-label="Adapted historical vow 生生世世，還生佛家" class="annotation-note yue-note" hidden="" id="yue-note-43" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Adapted historical vow</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-43" type="button">×</button>
+</div>
+<strong lang="zh-Hant">生生世世，還生佛家</strong><p>This wording is taken from Yang Guang’s vow. Its aspiration to be born into the Buddha’s family provides a deliberate counterpoint to the grandson’s wish to escape imperial birth.</p>
+<div class="yue-note-links"><a href="https://hermit.place/zh-TW/canon/t/t46n1934/juan-02/" rel="noopener noreferrer" target="_blank">《國清百錄》卷二 · 王受菩薩戒疏第二十六（T1934） ↗</a></div></aside><aside aria-label="Scriptural allusion 日月燈明之八王子" class="annotation-note yue-note" hidden="" id="yue-note-44" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Scriptural allusion</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-44" type="button">×</button>
+</div>
+<strong lang="zh-Hant">日月燈明之八王子</strong><p>The opening chapter of the Lotus Sutra recounts the eight sons of the final Buddha Sun Moon Bright, who followed him into religious life. Yang Guang draws on this example in his vow.</p>
+<div class="yue-note-links">
+<a href="https://hermit.place/zh-TW/canon/t/t46n1934/juan-02/" rel="noopener noreferrer" target="_blank">《國清百錄》卷二 · 王受菩薩戒疏第二十六（T1934） ↗</a><a href="https://zh.wikisource.org/zh-hant/%E5%A6%99%E6%B3%95%E8%93%AE%E8%8F%AF%E7%B6%93/01" rel="noopener noreferrer" target="_blank">《妙法蓮華經・序品第一》 ↗</a>
+</div></aside><aside aria-label="Scriptural allusion 大通智勝十六沙彌" class="annotation-note yue-note" hidden="" id="yue-note-45" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Scriptural allusion</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-45" type="button">×</button>
+</div>
+<strong lang="zh-Hant">大通智勝十六沙彌</strong><p>Chapter seven of the Lotus Sutra describes the sixteen sons of this Buddha renouncing their worldly treasures and becoming novices. The vow invokes kinship transformed into a shared Buddhist path.</p>
+<div class="yue-note-links">
+<a href="https://hermit.place/zh-TW/canon/t/t46n1934/juan-02/" rel="noopener noreferrer" target="_blank">《國清百錄》卷二 · 王受菩薩戒疏第二十六（T1934） ↗</a><a href="https://zh.wikisource.org/wiki/%E5%A6%99%E6%B3%95%E8%93%AE%E8%8F%AF%E7%B6%93/07" rel="noopener noreferrer" target="_blank">《妙法蓮華經・化城喻品第七》 ↗</a>
+</div></aside><aside aria-label="Adapted historical vow 眷屬因緣，法成等侶；俱出有流，到無為地" class="annotation-note yue-note" hidden="" id="yue-note-46" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Adapted historical vow</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-46" type="button">×</button>
+</div>
+<strong lang="zh-Hant">眷屬因緣，法成等侶；俱出有流，到無為地</strong><p>The closing clauses of Yang Guang’s vow express the aspiration that relatives become companions in the Dharma and together transcend conditioned existence. The English “unconditioned shore” renders 無為地 poetically.</p>
+<div class="yue-note-links"><a href="https://hermit.place/zh-TW/canon/t/t46n1934/juan-02/" rel="noopener noreferrer" target="_blank">《國清百錄》卷二 · 王受菩薩戒疏第二十六（T1934） ↗</a></div></aside>
+</div>
+</div>
+<div class="passage" id="yue-passage-16">
+<div class="chinese" lang="zh-Hant"><span class="passage-language" aria-hidden="true">原文</span><p>願其永離諸苦，常得清涼。<br><a aria-controls="yue-note-47" aria-expanded="false" class="annotation" data-note="yue-note-47" title="閱讀典故與史料註釋" role="button" href="#yue-note-47">不生帝室，還生佛家</a>。</p></div>
+<div class="modern" lang="zh-Hant">
+<span class="passage-language" aria-hidden="true">白話譯文</span>
+<p>願他永遠遠離一切苦難，常得清涼與安寧。</p>
+<p>願他不再出生於帝王之家，而能再生於佛陀之家。</p>
+</div>
+<div class="english" lang="en">
+<p>May he be freed forever from all suffering, and dwell always in cool, untroubled peace.</p>
+<p><a aria-controls="yue-note-47" aria-expanded="false" class="annotation" data-note="yue-note-47" title="Read source annotation" role="button" href="#yue-note-47">May he be born no more into the house of emperors, but into the family of the Buddha.</a></p>
+</div>
+<div class="yue-annotations"><aside aria-label="Author’s prayer 不生帝室，還生佛家" class="annotation-note yue-note" hidden="" id="yue-note-47" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Author’s prayer</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-47" type="button">×</button>
+</div>
+<strong lang="zh-Hant">不生帝室，還生佛家</strong><p>The narrator joins Yang Tong’s last prayer to Yang Guang’s earlier aspiration. This is the author’s new prayer for the prince, not a further historical quotation.</p>
+<div class="yue-note-links">
+<a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a><a href="https://hermit.place/zh-TW/canon/t/t46n1934/juan-02/" rel="noopener noreferrer" target="_blank">《國清百錄》卷二 · 王受菩薩戒疏第二十六（T1934） ↗</a>
+</div></aside></div>
+</div>
+<div class="passage" id="yue-passage-17">
+<div class="chinese" lang="zh-Hant"><span class="passage-language" aria-hidden="true">原文</span><p>香煙未歇，明月在庭。<br>洛水悠悠，斯願無窮。</p></div>
+<div class="modern" lang="zh-Hant">
+<span class="passage-language" aria-hidden="true">白話譯文</span>
+<p>香煙尚未散盡，明月依然照耀著庭院。</p>
+<p>洛水悠悠，流淌不息，我的這份祈願也永無止境。</p>
+</div>
+<div class="english" lang="en">
+<p>The incense has not yet ceased to burn; the moon still shines upon the courtyard.</p>
+<p>The waters of the Luo flow on, and with them goes my prayer, which knows no end.</p>
+</div>
+</div>
+<div class="passage" id="yue-passage-18">
+<div class="chinese" lang="zh-Hant"><span class="passage-language" aria-hidden="true">原文</span><p>余乃<a aria-controls="yue-note-48" aria-expanded="false" class="annotation" data-note="yue-note-48" title="閱讀典故與史料註釋" role="button" href="#yue-note-48">攬轡長嘆</a>，臨洛水而為歌。<br>歌曰：</p></div>
+<div class="modern" lang="zh-Hant">
+<span class="passage-language" aria-hidden="true">白話譯文</span>
+<p>於是，我拉起馬韁，深深地嘆息，在洛水之畔作歌道：</p>
+</div>
+<div class="english" lang="en"><p><a aria-controls="yue-note-48" aria-expanded="false" class="annotation" data-note="yue-note-48" title="Read source annotation" role="button" href="#yue-note-48">I gathered up the reins with a long sigh</a>, and there, beside the waters of the Luo, I sang:</p></div>
+<div class="yue-annotations"><aside aria-label="Literary echo 攬轡長嘆" class="annotation-note yue-note" hidden="" id="yue-note-48" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Literary echo</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-48" type="button">×</button>
+</div>
+<strong lang="zh-Hant">攬轡長嘆</strong><p>The return to the reins and lingering grief beside the Luo recalls the conclusion of Cao Zhi’s 洛神賦, where the narrator struggles to depart after the vision.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E6%B4%9B%E7%A5%9E%E8%B3%A6" rel="noopener noreferrer" target="_blank">曹植《洛神賦》 ↗</a></div></aside></div>
+</div>
+<div class="passage closing-poem" id="yue-passage-19">
+<div class="chinese" lang="zh-Hant"><span class="passage-language" aria-hidden="true">原文</span><p>槐風吹幔綠陰圓，<br><a aria-controls="yue-note-49" aria-expanded="false" class="annotation" data-note="yue-note-49" title="閱讀典故與史料註釋" role="button" href="#yue-note-49">手剪輕綃綴法筵</a>。<br>散卻珠璣空玉殿，<br><a aria-controls="yue-note-50" aria-expanded="false" class="annotation" data-note="yue-note-50" title="閱讀典故與史料註釋" role="button" href="#yue-note-50">咫尺北堂不得前</a>。<br>細篆縈梁香未歇，<br>孤燈照席影猶妍。<br><a aria-controls="yue-note-51" aria-expanded="false" class="annotation" data-note="yue-note-51" title="閱讀典故與史料註釋" role="button" href="#yue-note-51">不生帝室生蓮界</a>，<br>願共慈親續法緣。</p></div>
+<div class="modern" lang="zh-Hant">
+<span class="passage-language" aria-hidden="true">白話譯文</span>
+<p>槐樹枝葉繁茂，綠蔭如蓋，清風吹動著帷帳；<br>
+他曾親手裁剪輕薄的絲帛，裝點供佛的法筵。<br>
+珠玉珍寶皆已施捨，華美的宮殿如今只剩空寂；<br>
+慈母明明近在咫尺，他卻不能再到母親面前。<br>
+縷縷香煙縈繞於屋梁之間，淡淡的清香尚未散盡；<br>
+一盞孤燈照著他的席子，映出的身影依舊那樣秀美。<br>
+願他不再出生於帝王之家，而能生於蓮花淨土；<br>
+願他與慈愛的母親重逢，在佛法之中再續母子的因緣。</p>
+</div>
+<div class="english" lang="en">
+<p><em>Beneath the scholar tree, the curtains swayed,<br><a aria-controls="yue-note-49" aria-expanded="false" class="annotation" data-note="yue-note-49" title="Read source annotation" role="button" href="#yue-note-49">His own hands cut fine silk to grace the rite</a>;<br>His gems bestowed, how bare the halls of jade!<br><a aria-controls="yue-note-50" aria-expanded="false" class="annotation" data-note="yue-note-50" title="Read source annotation" role="button" href="#yue-note-50">His mother near, yet barred from him that night.</a></em></p>
+<p><em>About the beams the incense curled and spread,<br>Its quiet fragrance lingering in the air;<br>A lone lamp on his mat its soft light shed,<br>And still the shadow that he cast was fair.</em></p>
+<p><em><a aria-controls="yue-note-51" aria-expanded="false" class="annotation" data-note="yue-note-51" title="Read source annotation" role="button" href="#yue-note-51">Not in an emperor’s house, but lotus-land</a>,<br>May he be born beyond the reach of pain;<br>And with his mother, walking hand in hand,<br>May he renew their bond in Dharma once again.</em></p>
+</div>
+<div class="yue-annotations">
+<aside aria-label="Poetic elaboration 手剪輕綃綴法筵" class="annotation-note yue-note" hidden="" id="yue-note-49" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Poetic elaboration</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-49" type="button">×</button>
+</div>
+<strong lang="zh-Hant">手剪輕綃綴法筵</strong><p>The historical record supports making ritual banners and flowers from palace textiles. The particular image of the prince personally cutting silk beneath a scholar tree is not established by the cited passage.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/zh/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7187" rel="noopener noreferrer" target="_blank">《資治通鑑》卷一百八十七 · 唐紀三 ↗</a></div></aside><aside aria-label="Historical reference &amp; poetic diction 咫尺北堂不得前" class="annotation-note yue-note" hidden="" id="yue-note-50" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Historical reference &amp; poetic diction</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-50" type="button">×</button>
+</div>
+<strong lang="zh-Hant">咫尺北堂不得前</strong><p>北堂 is a conventional literary designation for a mother’s quarters. The prince’s denied request to see his mother is documented in the biography.</p>
+<div class="yue-note-links"><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a></div></aside><aside aria-label="Author’s prayer 不生帝室生蓮界" class="annotation-note yue-note" hidden="" id="yue-note-51" role="region" tabindex="-1"><div class="yue-note-heading">
+<span class="eyebrow">Author’s prayer</span><button aria-label="Close annotation" class="note-close" data-close-note="yue-note-51" type="button">×</button>
+</div>
+<strong lang="zh-Hant">不生帝室生蓮界</strong><p>The closing verse recasts the two historical vows into a wish for liberation and reunion with his mother. Lotus-land evokes Buddhist imagery of a pure realm; it is the author’s aspiration rather than a documented statement by Yang Tong.</p>
+<div class="yue-note-links">
+<a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank">《隋書》卷五十九 · 越王侗傳 ↗</a><a href="https://hermit.place/zh-TW/canon/t/t46n1934/juan-02/" rel="noopener noreferrer" target="_blank">《國清百錄》卷二 · 王受菩薩戒疏第二十六（T1934） ↗</a>
+</div></aside>
+</div>
+</div>
+<!-- pronunciation-attribution --><!-- pronunciation-data --><section aria-labelledby="yue-sources-title" class="sources yue-sources" id="yue-sources"><div class="eyebrow">References &amp; inspiration</div>
+<h3 id="yue-sources-title">Historical Sources and Literary Influences</h3>
+<p class="sources-cn-title" lang="zh-Hant">主要史料與文學淵源</p>
+<div class="yue-source-grid">
+<section class="yue-source-group"><h4>Historical records</h4>
+<ul>
+<li>
+<a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8/%E5%8D%B759" rel="noopener noreferrer" target="_blank"><span class="source-title" lang="zh-Hant">《隋書》越王侗傳</span></a><span class="source-detail" lang="en">Book of Sui, Biography of Yang Tong, Prince of Yue</span>
+</li>
+<li>
+<a href="https://zh.wikisource.org/zh/%E8%B3%87%E6%B2%BB%E9%80%9A%E9%91%91/%E5%8D%B7187" rel="noopener noreferrer" target="_blank"><span class="source-title" lang="zh-Hant">《資治通鑑》</span></a><span class="source-detail" lang="en">Comprehensive Mirror for Aid in Government</span>
+</li>
+</ul></section><section class="yue-source-group"><h4>Buddhist writings</h4>
+<ul><li>
+<a href="https://hermit.place/zh-TW/canon/t/t46n1934/juan-02/" rel="noopener noreferrer" target="_blank"><span class="source-title" lang="zh-Hant">《國清百錄》王受菩薩戒疏</span></a><span class="source-detail" lang="en"><cite>The Hundred Records of the Temple of National Purity</cite> (《國清百錄》), Petition on the Prince’s Reception of the Bodhisattva Precepts</span>
+</li></ul></section><section class="yue-source-group"><h4>Literary influences</h4>
+<ul>
+<li>
+<a href="https://zh.wikisource.org/wiki/%E6%B4%9B%E7%A5%9E%E8%B3%A6" rel="noopener noreferrer" target="_blank"><span class="source-title" lang="zh-Hant">曹植《洛神賦》</span></a><span class="source-detail" lang="en">Cao Zhi, Rhapsody on the Goddess of the Luo River</span>
+</li>
+<li>
+<a href="https://zh.wikisource.org/wiki/%E4%B8%96%E8%AA%AA%E6%96%B0%E8%AA%9E/%E5%AE%B9%E6%AD%A2" rel="noopener noreferrer" target="_blank"><span class="source-title" lang="zh-Hant">劉義慶《世說新語・容止》</span></a><span class="source-detail" lang="en">Liu Yiqing, A New Account of Tales of the World, Appearance and Bearing</span>
+</li>
+<li>
+<a href="https://digitalarchive.npm.gov.tw/Collection/Detail/29607?dep=P" rel="noopener noreferrer" target="_blank"><span class="source-title" lang="zh-Hant">謝莊《月賦》</span></a><span class="source-detail" lang="en">Xie Zhuang, Rhapsody on the Moon</span>
+</li>
+<li>
+<a href="https://zh.wikisource.org/zh/%E7%A5%9E%E5%A5%B3%E8%B3%A6_(%E5%AE%8B%E7%8E%89)" rel="noopener noreferrer" target="_blank"><span class="source-title" lang="zh-Hant">宋玉《神女賦》</span></a><span class="source-detail" lang="en">Song Yu, Rhapsody on the Goddess</span>
+</li>
+<li>
+<a href="https://zh.wikisource.org/zh-hant/%E9%9B%A2%E9%A8%B7" rel="noopener noreferrer" target="_blank"><span class="source-title" lang="zh-Hant">《楚辭・離騷》</span></a><span class="source-detail" lang="en">Songs of Chu, Li Sao</span>
+</li>
+</ul></section><section class="yue-source-group yue-extra-sources"><h4>Additional annotation references</h4>
+<ul>
+<li>
+<a href="https://zh.wikisource.org/wiki/%E8%A9%A9%E7%B6%93/%E5%8D%B7%E8%80%B3" rel="noopener noreferrer" target="_blank"><span class="source-title" lang="zh-Hant">《詩經・周南・卷耳》</span></a><span class="source-detail" lang="en">Book of Songs, Juan Er</span>
+</li>
+<li>
+<a href="https://zh.wikisource.org/wiki/%E7%A6%AE%E8%A8%98/%E7%8E%89%E8%97%BB" rel="noopener noreferrer" target="_blank"><span class="source-title" lang="zh-Hant">《禮記・玉藻》</span></a><span class="source-detail" lang="en">Book of Rites, Jade Pendants</span>
+</li>
+<li>
+<a href="https://zh.wikisource.org/zh-hant/%E9%9A%8B%E6%9B%B8/%E5%8D%B712" rel="noopener noreferrer" target="_blank"><span class="source-title" lang="zh-Hant">《隋書》卷十二 · 禮儀志</span></a><span class="source-detail" lang="en">Book of Sui, Treatise on Ritual</span>
+</li>
+<li>
+<a href="https://zh.wikisource.org/zh-hant/%E5%A6%99%E6%B3%95%E8%93%AE%E8%8F%AF%E7%B6%93/01" rel="noopener noreferrer" target="_blank"><span class="source-title" lang="zh-Hant">《妙法蓮華經・序品第一》</span></a><span class="source-detail" lang="en">Lotus Sutra, Introduction</span>
+</li>
+<li>
+<a href="https://zh.wikisource.org/wiki/%E5%A6%99%E6%B3%95%E8%93%AE%E8%8F%AF%E7%B6%93/07" rel="noopener noreferrer" target="_blank"><span class="source-title" lang="zh-Hant">《妙法蓮華經・化城喻品第七》</span></a><span class="source-detail" lang="en">Lotus Sutra, Parable of the Phantom City</span>
+</li>
+</ul></section>
+</div>
+<div aria-hidden="true" class="yue-source-end">❦</div></section>
+</div>
+<nav class="edition-related" aria-label="Related rhapsody">
+  <a href="{{route:reader-yan}}">Volume II · <span lang="zh-Hant">江都燕王賦</span> →</a>
+</nav>
+</div></section>

@@ -1,0 +1,1334 @@
+/* Sui collection: equal portrait cards, compact editorial footers. */
+#sui .volumes {
+  align-items: stretch;
+}
+#sui .sui-volume-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  height: 100%;
+}
+#sui .sui-volume-card > .volume-cover-link {
+  width: 100%;
+  flex: none;
+}
+#sui .sui-volume-card > .tile-copy {
+  flex: 1 1 auto;
+}
+#sui .sui-volume-card > .volume-actions {
+  flex: 0 0 auto;
+}
+#sui .sui-volume-card .tile-copy {
+  padding: 18px 19px 14px;
+  gap: 7px;
+}
+#sui .sui-volume-card .tile-copy > p:first-of-type {
+  min-height: 0;
+}
+#sui .sui-volume-card .status {
+  margin-top: auto;
+  padding-top: 10px;
+}
+#sui .volume-actions {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  padding: 0;
+  margin: 0 18px;
+  border-top: 1px solid #827f685c;
+}
+#sui .volume-action {
+  flex: 1 1 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  padding: 13px 4px 14px;
+  min-height: 66px;
+  border: 0;
+  border-radius: 0;
+  color: #e0cda5;
+  background: none;
+  font:
+    400 14px/1.35 Georgia,
+    "Times New Roman",
+    serif;
+  text-align: center;
+  transition:
+    color 0.2s,
+    background 0.2s;
+}
+#sui .volume-action + .volume-action {
+  border-left: 1px solid #827f685c;
+}
+#sui .volume-action small {
+  display: block;
+  margin-top: 4px;
+  font-size: 11px;
+  color: #c9b99b;
+  opacity: 1;
+  letter-spacing: 1px;
+}
+#sui .volume-action svg {
+  width: 12px;
+  height: 12px;
+  margin-right: 3px;
+  vertical-align: -1px;
+}
+#sui .volume-arrow {
+  font-size: 15px;
+  color: #c9ad79;
+}
+#sui .volume-action:hover {
+  color: #fff2d1;
+  background: #e3c99c0b;
+}
+@media (max-width: 1080px) and (min-width: 761px) {
+  #sui .volumes {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+  }
+  #sui .volumes > .volume,
+  #sui .volumes > .volume:last-child:nth-child(3) {
+    grid-column: auto;
+  }
+  #sui .volume-actions {
+    margin: 0 8px;
+  }
+  #sui .volume-action {
+    font-size: 12px;
+    gap: 3px;
+    padding-inline: 2px;
+  }
+  #sui .volume-action > span:first-child {
+    white-space: nowrap;
+  }
+  #sui .volume-action svg {
+    display: none;
+  }
+  #sui .sui-volume-card .tile-copy {
+    padding: 14px;
+  }
+}
+@media (max-width: 760px) {
+  #sui .volumes {
+    grid-auto-rows: auto;
+  }
+  #sui .sui-volume-card {
+    height: auto;
+  }
+}
+@media (max-width: 360px) {
+  #sui .volume-action svg {
+    display: none;
+  }
+}
+
+#sui .volume-cover-link {
+  display: block;
+}
+#sui .volume-verse {
+  margin-block-start: 12px;
+}
+#sui .volume-action {
+  text-decoration: none;
+}
+#sui .volume-action small {
+  font-family: "Archive Serif TC", "Noto Serif CJK TC", serif;
+}
+#sui :is(.volume-cover-link, .volume-action):focus-visible {
+  outline: 2px solid #f5d9a2;
+  outline-offset: -3px;
+}
+
+/* Editorial film presentation: one clear playback action, one external fallback. */
+#reader .yue-film {
+  max-width: 1084px;
+  margin: clamp(28px, 5vw, 64px) auto;
+  padding: clamp(14px, 2.8vw, 30px);
+  background: #f9f5eb;
+  color: #393e35;
+  border: 1px solid #c9bba2;
+  box-shadow: 0 10px 36px #18201a12;
+  box-sizing: border-box;
+}
+#reader .yue-film-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin: 0 0 18px;
+}
+#reader .yue-film-kicker {
+  font:
+    600 10px/1.5 Arial,
+    sans-serif;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #746345;
+  margin: 0 0 7px;
+}
+#reader .yue-film-heading h2 {
+  font-size: clamp(23px, 3.2vw, 33px);
+  line-height: 1.25;
+  font-weight: 400;
+  color: #354a3e;
+  margin: 0;
+}
+#reader .yue-film-heading h2 span {
+  font-size: 0.55em;
+  color: #75674f;
+  white-space: nowrap;
+  margin-inline-start: 0.45em;
+}
+#reader .yue-film .youtube-player {
+  border: 1px solid #9c917c;
+  border-radius: 4px;
+  aspect-ratio: 16/9;
+  background: #121a17;
+}
+#reader .yue-film .video-poster img {
+  object-fit: contain;
+}
+#reader .yue-film .video-poster {
+  position: static;
+  background: transparent;
+  text-align: center;
+}
+#reader .yue-film-play {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-block-start: 12px;
+  background: #42594c;
+  color: #fff9e9;
+  border: 1px solid #42594c;
+  border-radius: 4px;
+  padding: 12px 19px;
+  min-height: 44px;
+  box-sizing: border-box;
+  font:
+    600 13px/1.2 Arial,
+    sans-serif;
+  transition: background 0.18s ease;
+}
+#reader .yue-film-play svg {
+  width: 21px;
+  height: 21px;
+}
+#reader .video-poster:hover .yue-film-play {
+  background: #405748;
+}
+#reader .video-poster:focus-visible {
+  outline: 3px solid #826949;
+  outline-offset: 4px;
+}
+#reader .yue-film-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-top: 16px;
+}
+#reader .yue-film-credit {
+  font:
+    12px/1.6 Arial,
+    sans-serif;
+  color: #6f6657;
+  margin: 0;
+}
+#reader .yue-film-external {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  color: #3d5848;
+  font:
+    600 12px/1.4 Arial,
+    sans-serif;
+  text-decoration: none;
+  border-bottom: 1px solid #a9b3a5;
+  padding: 9px 0;
+}
+#reader .yue-film-external svg {
+  width: 15px;
+  height: 15px;
+}
+#reader .yue-film-external:hover {
+  border-bottom-color: #354a3e;
+}
+#reader .yue-film-external:focus-visible {
+  outline: 2px solid #9f8250;
+  outline-offset: 4px;
+}
+@media (prefers-reduced-motion: reduce) {
+  #reader .yue-film-play {
+    transition: none;
+  }
+}
+
+@media (max-width: 600px) {
+  #reader .yue-film-heading {
+    margin-bottom: 12px;
+  }
+  #reader .yue-film-heading h2 span {
+    display: block;
+    margin: 4px 0 0;
+  }
+  #reader .yue-film-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+  #reader .yue-film-play {
+    padding: 9px 12px;
+    font-size: 12px;
+  }
+}
+
+/* Author's preface — quiet, book-like editorial design. */
+#reader .yue-preface {
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  max-width: 940px;
+  margin: 54px auto 64px;
+  background: #fcf9f2;
+  color: #3e3932;
+  border: 1px solid #c7b89c;
+  padding: clamp(30px, 6vw, 78px);
+  box-shadow: 0 16px 38px #101b1b26;
+  border-radius: 1px;
+}
+#reader .yue-preface::before {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  border: 1px solid #e2d8c5;
+  pointer-events: none;
+  z-index: -1;
+}
+#reader .preface-header {
+  display: block;
+  height: auto;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  text-align: center;
+  margin: 0 0 26px;
+  background: transparent;
+}
+#reader .preface-kicker {
+  font:
+    600 10px/1.6 system-ui,
+    sans-serif;
+  letter-spacing: 0.24em;
+  color: #7c6752;
+  margin: 0 0 20px;
+  text-transform: uppercase;
+}
+#reader .preface-lotus {
+  display: block;
+  width: 124px;
+  height: 64px;
+  margin: 0 auto 15px;
+  color: #9a8a70;
+}
+#reader .preface-header h2 {
+  font:
+    400 clamp(34px, 5vw, 52px)/1.1 Georgia,
+    "Times New Roman",
+    serif;
+  color: #384b43;
+  margin: 0;
+  letter-spacing: -0.025em;
+}
+#reader .preface-header h2 span {
+  display: block;
+  font:
+    400 clamp(19px, 2.5vw, 25px)/1.5 "Noto Serif CJK TC",
+    "Songti TC",
+    "PMingLiU",
+    serif;
+  letter-spacing: 0.23em;
+  color: #786c58;
+  margin: 10px 0 0;
+  padding-left: 0.23em;
+}
+#reader .preface-byline {
+  font:
+    italic 16px/1.5 Georgia,
+    serif;
+  color: #746653;
+  margin: 15px 0 0;
+}
+#reader .preface-controls {
+  display: flex;
+  justify-content: center;
+  gap: 23px;
+  margin: 0 auto 35px;
+  padding: 0;
+  max-width: 650px;
+  border-bottom: 1px solid #ded4c3;
+}
+#reader .preface-controls button {
+  font:
+    500 13px/1.4 system-ui,
+    sans-serif;
+  padding: 10px 6px 12px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  background: transparent;
+  color: #746957;
+  cursor: pointer;
+}
+#reader .preface-controls button[aria-pressed="true"] {
+  background: transparent;
+  color: #385648;
+  border-color: #557363;
+  font-weight: 650;
+}
+#reader .preface-controls button:hover {
+  color: #385648;
+}
+#reader .preface-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  margin: 38px auto 0;
+  padding: 0;
+  max-width: 650px;
+  border: 0;
+  color: #9c8967;
+}
+#reader .preface-footer > span {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  font-size: 24px;
+  line-height: 1;
+}
+#reader .preface-footer > span::before,
+#reader .preface-footer > span::after {
+  content: "";
+  height: 1px;
+  background: #ded4c3;
+  flex: 1;
+}
+#reader .preface-next {
+  font:
+    500 13px/1.5 system-ui,
+    sans-serif;
+  border: 0;
+  border-bottom: 1px solid #a89c84;
+  background: transparent;
+  color: #426151;
+  padding: 6px 0 8px;
+  border-radius: 0;
+  cursor: pointer;
+}
+#reader .preface-next span {
+  font-size: 12px;
+  margin-left: 8px;
+  color: #786c58;
+}
+#reader .yue-preface button:focus-visible {
+  outline: 2px solid #557363;
+  outline-offset: 4px;
+}
+
+/* Optional preface and direct entry points */
+#reader .yue-reading-menu {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 1fr;
+  max-width: 940px;
+  margin: 24px auto 34px;
+  gap: 10px;
+}
+#reader .yue-reading-menu a {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 5px;
+  min-height: 74px;
+  text-align: left;
+  padding: 14px 35px 14px 18px;
+  background: #f8f4e9;
+  color: #3e4d45;
+  border: 1px solid #b4a68d;
+  border-radius: 3px;
+  cursor: pointer;
+  font:
+    400 17px/1.3 Georgia,
+    serif;
+}
+#reader .yue-reading-menu small {
+  font:
+    400 12px/1.4 "Noto Serif CJK TC",
+    "Songti TC",
+    serif;
+  color: #776d59;
+  letter-spacing: 0.08em;
+}
+#reader .yue-reading-menu .yue-menu-primary {
+  background: #42594c;
+  color: #fffaf0;
+  border-color: #829082;
+}
+#reader .yue-reading-menu .yue-menu-primary small {
+  color: #deddd1;
+}
+#reader .yue-menu-arrow {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  opacity: 0.8;
+}
+#reader .yue-reading-menu a:hover {
+  filter: brightness(0.95);
+}
+#reader .yue-reading-menu a:focus-visible,
+#reader .yue-reader-shortcuts a:focus-visible {
+  outline: 2px solid #a88a50;
+  outline-offset: 3px;
+}
+#reader #yue-preface,
+#reader #yue-reader,
+#reader #yue-video,
+#reader #yue-video-player {
+  scroll-margin-top: 110px;
+}
+#reader .yue-preface[data-preface-expanded="false"] {
+  padding-block: clamp(26px, 4vw, 44px);
+}
+#reader .yue-preface[data-preface-expanded="false"] .preface-lotus {
+  height: 44px;
+  width: 90px;
+  margin-bottom: 10px;
+}
+#reader .yue-preface[data-preface-expanded="false"] .preface-header {
+  margin-bottom: 15px;
+}
+#reader .yue-preface[data-preface-expanded="false"] .preface-controls {
+  margin-bottom: 20px;
+}
+#reader
+  .yue-preface[data-preface-expanded="false"]
+  .preface-body
+  p:not(:first-child) {
+  display: none;
+}
+#reader
+  .yue-preface[data-preface-expanded="false"]
+  .preface-body
+  p:first-child {
+  margin-bottom: 0;
+}
+#reader .preface-disclosure {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  margin: 24px auto 0;
+}
+#reader .preface-expand {
+  font:
+    500 14px/1.45 system-ui,
+    sans-serif;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 12px 18px;
+  color: #365648;
+  background: transparent;
+  border: 1px solid #9cab9c;
+  border-radius: 3px;
+  cursor: pointer;
+}
+#reader .preface-expand:hover {
+  background: #e9eee4;
+}
+#reader .preface-disclosure small {
+  font:
+    400 11px/1.4 system-ui,
+    sans-serif;
+  color: #80735e;
+  letter-spacing: 0.05em;
+}
+#reader .yue-preface[data-preface-expanded="false"] .preface-footer {
+  margin-top: 20px;
+}
+#reader .yue-preface[data-preface-expanded="false"] .preface-footer > span {
+  display: none;
+}
+#reader .yue-reader-shortcuts {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  padding: 0 0 14px;
+  margin: 0 0 18px;
+  border-bottom: 1px solid #b8a98c55;
+}
+#reader .yue-reader-shortcuts a {
+  font:
+    500 12px/1.5 system-ui,
+    sans-serif;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  padding: 5px 2px;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#reader .yue-reader-shortcuts span {
+  margin-left: 5px;
+  opacity: 0.75;
+}
+@media (max-width: 600px) {
+  #reader .yue-reading-menu {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  #reader .yue-reading-menu .yue-menu-primary {
+    grid-column: 1/-1;
+  }
+  #reader .yue-reading-menu a {
+    min-height: 62px;
+    padding: 11px 27px 11px 12px;
+    font-size: 15px;
+  }
+  #reader .yue-menu-arrow {
+    right: 10px;
+  }
+  #reader .yue-reader-shortcuts {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 600px) {
+  #reader .yue-preface {
+    margin: 32px auto 40px;
+    padding: 30px 24px;
+  }
+  #reader .yue-preface::before {
+    inset: 6px;
+  }
+  #reader .preface-controls {
+    margin-bottom: 25px;
+  }
+}
+
+#reader .yue-reading-menu a,
+#reader .preface-next {
+  text-decoration: none;
+}
+#reader .preface-controls {
+  flex-wrap: wrap;
+  gap: 8px 24px;
+}
+#reader .preface-parallel {
+  max-width: 65ch;
+  margin-inline: auto;
+  color: #403a32;
+}
+#reader .yue-preface[data-preface-mode="zh"] .preface-parallel {
+  max-width: 34em;
+}
+#reader .yue-preface[data-preface-mode="both"] {
+  max-width: 1200px;
+  padding-inline: clamp(23px, 4vw, 56px);
+}
+#reader .yue-preface[data-preface-mode="both"] .preface-parallel {
+  max-width: 1080px;
+}
+#reader .yue-preface[data-preface-mode="en"] .preface-cell[lang="zh-Hant"],
+#reader .yue-preface[data-preface-mode="zh"] .preface-cell[lang="en"],
+#reader .yue-preface:not([data-preface-mode="both"]) .preface-parallel-head,
+#reader
+  .yue-preface[data-preface-expanded="false"]
+  .preface-pair
+  ~ .preface-pair {
+  display: none;
+}
+#reader .preface-cell {
+  min-width: 0;
+  font:
+    400 clamp(17px, 1.6vw, 19px)/1.78 Georgia,
+    serif;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+#reader .preface-cell[lang="zh-Hant"] {
+  font-family:
+    "Archive Serif TC", "Noto Serif CJK TC", "Songti TC", PMingLiU, serif;
+  font-size: clamp(18px, 1.8vw, 21px);
+  line-height: 2;
+  letter-spacing: 0.025em;
+  line-break: strict;
+}
+#reader .preface-cell p {
+  font: inherit;
+  color: inherit;
+  margin: 0 0 1.15em;
+  text-align: start;
+}
+#reader .preface-cell p:last-child {
+  margin-bottom: 0;
+}
+#reader
+  .yue-preface:not([data-preface-mode="both"])
+  .preface-pair
+  + .preface-pair {
+  margin-block-start: 1.15em;
+}
+#reader
+  .yue-preface:not([data-preface-mode="both"])
+  .preface-pair:last-child
+  [lang="en"]
+  p {
+  color: #6f6555;
+  font-style: italic;
+}
+#reader
+  .yue-preface[data-preface-mode="both"]
+  :is(.preface-parallel-head, .preface-pair) {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  position: relative;
+  gap: clamp(12px, 4vw, 52px);
+}
+#reader .yue-preface[data-preface-mode="both"] .preface-cell {
+  font-size: clamp(15px, 1.35vw, 18px);
+}
+#reader .yue-preface[data-preface-mode="both"] .preface-cell[lang="zh-Hant"] {
+  font-size: clamp(16px, 1.5vw, 20px);
+}
+#reader .yue-preface[data-preface-mode="both"] .preface-pair {
+  padding: 21px 0;
+}
+#reader .yue-preface[data-preface-mode="both"] .preface-pair + .preface-pair {
+  border-top: 1px solid #e5dccb;
+}
+#reader .yue-preface[data-preface-mode="both"] .preface-pair::before {
+  content: "";
+  position: absolute;
+  inset: 20px auto 20px 50%;
+  width: 1px;
+  background: #ddd3c1;
+}
+#reader .preface-parallel-head span {
+  font:
+    500 12px/1.6 system-ui,
+    sans-serif;
+  letter-spacing: 0.07em;
+  color: #62533f;
+  background: #eee7d9;
+  padding: 9px 12px;
+  border-bottom: 1px solid #d2c3a8;
+}
+#reader .preface-parallel-head span:last-child {
+  background: #e6ece3;
+  color: #42594c;
+  border-color: #a6b6a9;
+}
+#reader
+  .yue-preface[data-preface-expanded="false"]
+  .preface-pair
+  ~ .preface-pair {
+  display: none;
+}
+@media (max-width: 720px) {
+  #reader .yue-preface[data-preface-mode="both"] .preface-cell {
+    line-height: 1.65;
+  }
+  #reader .yue-preface[data-preface-mode="both"] .preface-cell[lang="zh-Hant"] {
+    line-height: 1.85;
+  }
+  #reader .preface-parallel-head span {
+    font-size: 11px;
+    letter-spacing: 0;
+    padding: 7px 6px;
+  }
+}
+
+/* Matched paragraphs and facing-page typography. */
+#reader #yue-reader .passage > :is(.chinese, .english, .modern) {
+  min-width: 0;
+  text-align: start;
+  word-spacing: normal;
+  word-break: normal;
+  overflow-wrap: break-word;
+}
+#reader #yue-reader .passage > :is(.chinese, .modern) {
+  font-family:
+    "Archive Serif TC", "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif;
+  line-break: strict;
+  letter-spacing: 0.02em;
+  line-height: 1.95;
+}
+#reader #yue-reader .passage > .english {
+  font-family: var(--serif);
+  letter-spacing: normal;
+  line-height: 1.76;
+  hyphens: none;
+}
+#reader #yue-reader .passage p {
+  margin: 0 0 0.95em;
+  word-break: normal;
+  overflow-wrap: break-word;
+  text-align: inherit;
+}
+#reader #yue-reader .passage p:last-child {
+  margin-bottom: 0;
+}
+#reader #yue-reader .annotation {
+  letter-spacing: inherit;
+  word-spacing: inherit;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  max-width: 100%;
+  vertical-align: baseline;
+  border-bottom: 0;
+  text-decoration: underline dotted #9c8057;
+  text-underline-offset: 0.19em;
+  text-decoration-thickness: 1px;
+}
+#reader #yue-reader[data-annotations="off"] .annotation {
+  text-decoration: none;
+}
+#reader #yue-reader:is([data-mode="both"], [data-mode="chinese-parallel"]) {
+  --reading-gap: clamp(24px, 3vw, 42px);
+}
+#reader
+  #yue-reader:is([data-mode="both"], [data-mode="chinese-parallel"])
+  :is(.passage, .parallel-labels) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  column-gap: var(--reading-gap);
+  align-items: start;
+}
+#reader
+  #yue-reader:is([data-mode="both"], [data-mode="chinese-parallel"])
+  .passage {
+  padding: 23px 0;
+  row-gap: 12px;
+}
+#reader
+  #yue-reader:is([data-mode="both"], [data-mode="chinese-parallel"])
+  .passage::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 19px;
+  bottom: 19px;
+  width: 1px;
+  background: #d9cdb8;
+  pointer-events: none;
+}
+#reader #yue-reader[data-mode="chinese-parallel"] .passage {
+  position: relative;
+}
+#reader
+  #yue-reader:is([data-mode="both"], [data-mode="chinese-parallel"])
+  .passage
+  > .chinese {
+  grid-column: 1;
+  grid-row: 1;
+  font-size: clamp(17px, 1.65vw, 21px);
+  padding: 0;
+}
+#reader #yue-reader[data-mode="both"] .passage > .english {
+  grid-column: 2;
+  grid-row: 1;
+  font-size: clamp(16px, 1.4vw, 18px);
+}
+#reader #yue-reader[data-mode="chinese-parallel"] .passage > .modern {
+  grid-column: 2;
+  grid-row: 1;
+  font-size: clamp(17px, 1.6vw, 20px);
+  padding: 0 0 0 12px;
+  border-inline-start: 2px solid #a6b6a9;
+  background: none;
+  color: #293e35;
+  align-self: start;
+}
+#reader
+  #yue-reader:is([data-mode="both"], [data-mode="chinese-parallel"])
+  .passage
+  .yue-annotations {
+  grid-column: 1/-1;
+  grid-row: 2;
+}
+#reader #yue-reader .yue-annotations:not(:has(.yue-note:not([hidden]))) {
+  display: none;
+}
+#reader #yue-reader .parallel-labels > span {
+  padding: 8px 10px;
+  background: #ede5d6;
+  color: #62533f;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+  font-size: 13px;
+  text-transform: none;
+  font-weight: 500;
+}
+#reader #yue-reader .parallel-labels > :is(.english-label, .modern-label) {
+  background: #e6ece3;
+  color: #3b5546;
+  border-inline-start: 2px solid #94a895;
+}
+#reader #yue-reader[data-mode="english"] .passage > .english {
+  font-size: clamp(17px, 1.65vw, 19px);
+}
+#reader #yue-reader[data-mode="chinese"] .passage > .chinese {
+  font-size: clamp(19px, 1.9vw, 23px);
+}
+#reader #yue-reader[data-mode="modern"] .passage > .modern {
+  font-size: clamp(18px, 1.8vw, 21px);
+}
+#reader #yue-reader .closing-poem > :is(.chinese, .english, .modern) {
+  text-align: center;
+}
+#reader #yue-reader .source-title-english {
+  display: block;
+  font-style: italic;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+#reader #yue-reader[data-mode="both"] .passage > .english {
+  border: none;
+  padding-inline-start: 0;
+}
+#reader
+  #yue-reader:is([data-mode="both"], [data-mode="chinese-parallel"])
+  .passage-language {
+  display: none;
+}
+@media (max-width: 720px) {
+  #reader #yue-reader:is([data-mode="both"], [data-mode="chinese-parallel"]) {
+    --reading-gap: clamp(12px, 3vw, 24px);
+  }
+  #reader
+    #yue-reader:is([data-mode="both"], [data-mode="chinese-parallel"])
+    .passage {
+    padding-block: 16px;
+  }
+  #reader #yue-reader[data-mode="both"] .passage > .english {
+    font-size: clamp(15px, 2.5vw, 17px);
+    line-height: 1.65;
+  }
+  #reader
+    #yue-reader:is([data-mode="both"], [data-mode="chinese-parallel"])
+    .passage
+    > .chinese,
+  #reader #yue-reader[data-mode="chinese-parallel"] .passage > .modern {
+    font-size: clamp(16px, 2.8vw, 19px);
+    line-height: 1.85;
+  }
+  #reader #yue-reader[data-mode="chinese-parallel"] .passage > .modern {
+    padding-inline-start: 0;
+    border-inline-start: 0;
+  }
+  #reader #yue-reader .parallel-labels > span {
+    padding: 7px 6px;
+    font-size: 11px;
+    letter-spacing: 0;
+    overflow-wrap: anywhere;
+  }
+  #reader #yue-reader .reader-head {
+    position: static;
+  }
+}
+
+/* Inline links preserve word wrapping across annotation boundaries. */
+#reader #yue-reader .annotation[aria-disabled="true"] {
+  background: transparent;
+  color: inherit;
+  cursor: inherit;
+  text-decoration: none;
+}
+
+/* Optional reading aid. Plain text is restored when pronunciation is off. */
+#reader .pronunciation-controls {
+  flex-basis: 100%;
+  display: grid;
+  gap: 6px;
+  color: #675e4d;
+  font: 13px/1.5 system-ui, sans-serif;
+}
+
+#reader .pronunciation-controls p {
+  margin: 0;
+}
+
+#reader .pronunciation-label {
+  color: #514735;
+  font-weight: 600;
+}
+
+#reader .pronunciation-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+#reader #yue-reader .reader-head :is(.toggle button, .pronunciation-options button, .annotation-toggle) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3em;
+  box-sizing: border-box;
+  min-height: 38px;
+  padding: 6px 10px;
+  border: 1px solid #a39882;
+  border-radius: 3px;
+  color: #514735;
+  background: transparent;
+  font: 13px/1.5 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+#reader #yue-reader .reader-head :is(.toggle button, .pronunciation-options button, .annotation-toggle)[aria-pressed="true"] {
+  color: #334f42;
+  background: #e6ece3;
+  border-color: #84998a;
+}
+
+#reader #yue-reader .reader-head button:focus-visible {
+  outline: 2px solid #536f5d;
+  outline-offset: 2px;
+}
+
+#reader #yue-reader[data-mode="modern"] .annotation-toggle,
+#reader:not([data-edition="yan"]) #yue-reader[data-mode="english"] .annotation-toggle {
+  display: none;
+}
+
+#reader .pronunciation-controls a,
+#reader .pronunciation-attribution a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+#reader:is([data-pronunciation="zhuyin"], [data-pronunciation="pinyin"]) #yue-reader .passage > .chinese {
+  font-size: clamp(22px, 2.1vw, 27px);
+}
+
+#reader:is([data-pronunciation="zhuyin"], [data-pronunciation="pinyin"]) #yue-reader[data-mode="chinese"] .passage > .chinese {
+  font-size: clamp(24px, 2.3vw, 29px);
+}
+
+#reader[data-pronunciation="zhuyin"] #yue-reader .passage > .chinese {
+  line-height: 2.6;
+}
+
+#reader[data-pronunciation="pinyin"] #yue-reader .passage > .chinese {
+  line-height: 2.9;
+}
+
+#reader .pronunciation-ruby {
+  ruby-position: over;
+  letter-spacing: 0;
+}
+
+#reader .pronunciation-ruby rt {
+  font-family: "Archive Serif TC", "Noto Serif CJK TC", "Songti TC", serif;
+  font-size: max(0.47em, 10px);
+  font-weight: normal;
+  line-height: 1.3;
+  padding-inline: 0.14em;
+  letter-spacing: 0;
+  color: #675c47;
+  text-decoration: none;
+}
+
+#reader[data-pronunciation="pinyin"] .pronunciation-ruby rt {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: max(0.52em, 11px);
+  padding-inline: 0.24em;
+  white-space: nowrap;
+}
+
+#reader .yue-title .pronunciation-ruby rt {
+  font-size: max(0.35em, 10px);
+  color: #e0cda5;
+}
+
+#reader[data-pronunciation="pinyin"] .yue-title .pronunciation-ruby rt {
+  font-size: max(0.35em, 11px);
+}
+
+#reader .pronunciation-attribution {
+  color: #675c47;
+  font-size: 0.85rem;
+  margin-block: 1.25rem;
+}
+
+/* Volume II keeps its own accent colors and unpublished film panel. */
+#reader[data-edition="yan"] .yue-menu-primary {
+  background: #76473f;
+  border-color: #b08c70;
+}
+
+#reader[data-edition="yan"] .yan-film-placeholder {
+  padding: 36px;
+  border: 1px solid #8e8066;
+  background: #233638;
+  color: #eddfc5;
+  text-align: center;
+}
+
+#reader[data-edition="yan"] .yan-film-placeholder h3 {
+  margin: 0 0 12px;
+  font: 400 24px Georgia, serif;
+}
+
+#reader[data-edition="yan"] .yan-film-placeholder p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+#reader[data-edition="yan"] .preface-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 28px 0 18px;
+  color: #a18463;
+}
+
+#reader[data-edition="yan"] .preface-divider span {
+  flex: 1;
+  max-width: 160px;
+  border-top: 1px solid #c3aa8f;
+}
+
+#reader[data-edition="yan"] .preface-divider svg {
+  flex: none;
+  width: 58px;
+  height: 26px;
+}
+
+#reader[data-edition="yan"] .yue-preface[data-preface-expanded="false"] .preface-divider {
+  display: none;
+}
+
+#reader[data-edition="yan"] .preface-pair .preface-cell p {
+  margin: 0;
+}
+
+#reader[data-edition="yan"] .preface-pair .preface-cell p + p {
+  margin-top: 1.15em;
+}
+
+#reader[data-edition="yan"] .preface-pair.preface-emphasis .preface-cell {
+  padding: 8px 5px 16px;
+  border: 0;
+  background: transparent;
+}
+
+#reader[data-edition="yan"] .preface-pair.preface-emphasis .preface-cell p {
+  color: #72554a;
+  text-align: center;
+  text-wrap: balance;
+}
+
+#reader[data-edition="yan"] .preface-emphasis .preface-cell[lang="en"] p {
+  max-width: 35ch;
+  margin-inline: auto;
+  font: italic 400 clamp(23px, 2.3vw, 29px) / 1.48 Baskerville, "EB Garamond", Palatino, Georgia, serif;
+  letter-spacing: 0;
+}
+
+#reader[data-edition="yan"] .preface-emphasis .preface-cell[lang="zh-Hant"] p {
+  font-size: clamp(20px, 2vw, 25px);
+  font-weight: 600;
+  line-height: 1.95;
+  letter-spacing: 0.055em;
+}
+
+#reader[data-edition="yan"] .yue-preface[data-preface-mode="both"] .preface-emphasis .preface-cell[lang="en"] p {
+  font-size: clamp(17px, 1.95vw, 25px);
+}
+
+#reader[data-edition="yan"] .yue-preface[data-preface-mode="both"] .preface-emphasis .preface-cell[lang="zh-Hant"] p {
+  font-size: clamp(17px, 1.8vw, 23px);
+}
+
+#reader[data-edition="yan"] .yue-preface[data-preface-mode="both"] .preface-emphasis::before {
+  display: none;
+}
+
+#reader[data-edition="yan"] .passage > .chinese p {
+  margin: 0;
+}
+
+#reader[data-edition="yan"][data-pronunciation="off"] .reader-paper[data-mode="chinese"] .passage .chinese p {
+  line-height: 2.05;
+}
+
+#reader[data-edition="yan"] .passage > .chinese a.annotation {
+  overflow-wrap: anywhere;
+}
+
+#reader .edition-related {
+  max-width: 940px;
+  margin: 28px auto 0;
+  color: #dfcfad;
+  text-align: center;
+}
+
+#reader .edition-related a {
+  padding-bottom: 5px;
+  border-bottom: 1px solid #b5a181;
+}
+
+@media (max-width: 700px) {
+  #reader[data-edition="yan"] .yan-film-placeholder {
+    padding: 24px;
+  }
+}
+
+#reader .film-pronunciation-note {
+  margin-top: 19px;
+  padding-top: 16px;
+  border-top: 1px solid #d8cdb8;
+  color: #625b4e;
+}
+
+#reader .film-note-heading {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 0 0 10px;
+  color: #4b6254;
+  font: 500 11px / 1.5 Arial, sans-serif;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+#reader .film-note-heading svg {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  color: #a58d65;
+}
+
+#reader .film-note-heading span[lang="zh-Hant"] {
+  font-size: 12px;
+  letter-spacing: 0.05em;
+}
+
+#reader .film-note-language {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  margin: 8px 0 14px;
+}
+
+#reader .film-note-language button {
+  appearance: none;
+  min-width: 76px;
+  min-height: 32px;
+  padding: 5px 10px;
+  border: 1px solid #cbbda6;
+  border-radius: 2px;
+  background: transparent;
+  color: #665d4c;
+  font: 400 12px / 1.4 Arial, sans-serif;
+  text-align: center;
+  cursor: pointer;
+}
+
+#reader .film-note-language button[aria-pressed="true"] {
+  border-color: #4b6254;
+  background: #4b6254;
+  color: #fff;
+}
+
+#reader .film-note-language button:focus-visible,
+#reader .film-pronunciation-note a:focus-visible {
+  outline: 2px solid #9f8250;
+  outline-offset: 3px;
+}
+
+#reader .film-note-columns {
+  max-width: 640px;
+  margin-inline: auto;
+}
+
+#reader .film-note-columns p {
+  margin: 0;
+  color: #625b4e;
+  font: 400 14px / 1.65 Georgia, "Times New Roman", serif;
+  overflow-wrap: break-word;
+}
+
+#reader .film-note-columns p[lang="zh-Hant"] {
+  font-family: "Archive Serif TC", "Noto Serif CJK TC", "Songti TC", "PMingLiU", serif;
+  line-height: 1.8;
+}
+
+#reader .film-pronunciation-note[data-film-note-mode="en"] p[lang="zh-Hant"],
+#reader .film-pronunciation-note[data-film-note-mode="zh"] p[lang="en"] {
+  display: none;
+}
+
+#reader .film-pronunciation-note a {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 7px;
+  margin-top: 11px;
+  padding: 2px 0;
+  border-bottom: 1px solid #a9b3a5;
+  color: #405b4c;
+  font: 400 12px / 1.6 Arial, sans-serif;
+  text-decoration: none;
+}
+
+#reader .film-pronunciation-note a:hover {
+  border-color: #76473f;
+  color: #76473f;
+}
+
+#reader:has(.film-pronunciation-note) #yue-pronunciation-label {
+  scroll-margin-top: 24px;
+}
+
+#reader .yue-film:has(.film-pronunciation-note) .yue-film-footer {
+  margin-top: 14px;
+}
+
+#reader .yue-film:has(.film-pronunciation-note) .yue-film-footer > div {
+  min-width: 0;
+}
+
+#reader .yue-film:has(.film-pronunciation-note) .yue-film-footer .yue-film-credit {
+  margin: 0;
+  color: #514a3e;
+  font: 500 13px / 1.65 Arial, sans-serif;
+}
+
+#reader .yue-film:has(.film-pronunciation-note) .yue-film-footer .yue-film-credit + .yue-film-credit {
+  margin-top: 2px;
+  color: #6f6657;
+  font-weight: 400;
+}

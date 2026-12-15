@@ -1,0 +1,49 @@
+<article aria-labelledby="where-two-paths-meet-title" class="letters-stationery opening-letter" id="where-two-paths-meet" tabindex="-1">
+<nav aria-label="Return to Unsent Letters" class="letter-return-top"><a class="letter-return-link" href="{{route:letters}}#letter-card-where-two-paths-meet">← Back to Unsent Letters</a></nav>
+<header class="letter-header"><div class="eyebrow">A meditation after Robert Frost on cycles, time, and convergence</div><h1 id="where-two-paths-meet-title">Two Roads in a Yellow Wood</h1><blockquote class="letter-epigraph frost-epigraph"><p>“Two roads diverged in a yellow wood...”</p><cite>— Robert Frost, <em>The Road Not Taken</em></cite></blockquote><svg aria-hidden="true" class="new-letter-ornament" viewBox="0 0 70 90" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="#7e8b70" stroke-width="1.4" stroke-linecap="round"><path d="M19 84 C24 64 57 51 56 30 C55 10 27 7 17 25 C5 47 32 64 50 48 C66 32 48 17 34 24 C22 30 22 43 37 47"/><path d="M24 71 Q7 68 8 54 Q24 58 24 71 M45 54 Q61 55 66 41 Q49 39 45 54 M15 36 Q3 30 8 17 Q21 24 15 36 M49 19 Q49 6 61 5 Q65 17 49 19" fill="#a1ac90"/></g><g fill="#a5a9c2" stroke="#848da8" stroke-width=".7"><path d="M34 24 C20 18 24 8 33 12 C35 2 46 7 44 16 C56 18 47 29 34 24Z"/><path d="M34 24 Q34 16 39 15" fill="none"/></g><circle cx="37" cy="18" r="2" fill="#d2b77c"/></svg></header>
+<div class="letter-text">
+<p>In computer science, a linked list is a simple structure made up of connected points, almost like a path. Sometimes that path comes to a clean end. Other times, it loops back on itself and forms a cycle. To figure out whether a cycle exists, there is a well-known algorithm that uses two pointers moving along the path at different speeds: a slow pointer that moves one step at a time, and a fast pointer that moves two steps at a time.</p>
+<p>At first glance, it sounds like a race between the hare and the tortoise, but that is not really what is going on. If the path is straight, the fast pointer simply reaches the end and stops, which tells us there is no loop. If the path is circular, however, neither pointer ever leaves it. They just keep moving. On a loop, being "ahead" or "behind" stops meaning very much, because any two travelers moving at different speeds are bound to cross paths eventually. When they do meet, it is not about who won or who fell behind. It just tells us something about the shape of the path itself: they have arrived at the same point in a repeating structure.</p>
+<figure class="letter-figure floyd-figure" aria-labelledby="two-roads-figure-caption">
+  <div class="floyd-heading">Floyd's cycle detection</div>
+  <p class="floyd-intro">Both pointers start at the head of the list.</p>
+  <div class="floyd-legend"><span class="slow-key">Slow: +1 node</span><span class="fast-key">Fast: +2 nodes</span></div>
+  <section class="floyd-panel" aria-label="Acyclic linked list">
+    <h3>01 · Without a cycle</h3>
+    <svg viewBox="0 0 480 126" role="img" aria-labelledby="floyd-linear-title" xmlns="http://www.w3.org/2000/svg">
+      <title id="floyd-linear-title">A points to B, B to C, C to D, D to null. At step two, slow is at C and fast is null.</title>
+      <defs><marker id="floyd-arrow-linear" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#776b5c"/></marker></defs>
+      <g class="floyd-edges" marker-end="url(#floyd-arrow-linear)"><path d="M83 64 H132"/><path d="M183 64 H232"/><path d="M283 64 H332"/><path d="M383 64 H426"/></g>
+      <g class="floyd-nodes"><rect x="36" y="44" width="46" height="40" rx="5"/><rect x="136" y="44" width="46" height="40" rx="5"/><rect x="236" y="44" width="46" height="40" rx="5"/><rect x="336" y="44" width="46" height="40" rx="5"/></g>
+      <g class="floyd-labels"><text x="59" y="65">A</text><text x="159" y="65">B</text><text x="259" y="65">C</text><text x="359" y="65">D</text><text x="450" y="65" class="floyd-null">null</text></g>
+      <text class="floyd-small" x="59" y="103" text-anchor="middle">head</text>
+      <g class="floyd-slow"><text x="259" y="17" text-anchor="middle">slow</text><path d="M259 23 V39 l-4 -5 M259 39 l4 -5"/></g>
+      <g class="floyd-fast"><text x="450" y="17" text-anchor="middle">fast</text><path d="M450 23 V39 l-4 -5 M450 39 l4 -5"/></g>
+    </svg>
+    <table class="floyd-trace" aria-label="Acyclic pointer trace"><thead><tr><th scope="col">Step</th><th scope="col" class="slow-key">Slow</th><th scope="col" class="fast-key">Fast</th></tr></thead><tbody><tr><td>0</td><td>A</td><td>A</td></tr><tr><td>1</td><td>B</td><td>C</td></tr><tr class="trace-final"><td>2</td><td>C</td><td>null</td></tr></tbody></table>
+    <p class="floyd-result">Result: no cycle — fast reaches null.</p>
+  </section>
+  <section class="floyd-panel" aria-label="Cyclic linked list">
+    <h3>02 · With a cycle</h3>
+    <svg viewBox="0 0 480 194" role="img" aria-labelledby="floyd-cycle-title" xmlns="http://www.w3.org/2000/svg">
+      <title id="floyd-cycle-title">A points to B, B to C, C to D, D to E, and E back to C. At step three, both pointers meet at D.</title>
+      <defs><marker id="floyd-arrow-cycle" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#776b5c"/></marker></defs>
+      <g class="floyd-edges" marker-end="url(#floyd-arrow-cycle)"><path d="M83 64 H132"/><path d="M183 64 H232"/><path d="M283 64 H372"/><path d="M399 85 V127"/><path d="M373 151 H259 V88"/></g>
+      <g class="floyd-nodes"><rect x="36" y="44" width="46" height="40" rx="5"/><rect x="136" y="44" width="46" height="40" rx="5"/><rect x="236" y="44" width="46" height="40" rx="5"/><rect class="floyd-meeting" x="376" y="44" width="46" height="40" rx="5"/><rect x="376" y="131" width="46" height="40" rx="5"/></g>
+      <g class="floyd-labels"><text x="59" y="65">A</text><text x="159" y="65">B</text><text x="259" y="65">C</text><text x="399" y="65">D</text><text x="399" y="152">E</text></g>
+      <text class="floyd-small" x="59" y="103" text-anchor="middle">head</text><text class="floyd-small" x="328" y="140" text-anchor="middle">back to C</text>
+      <g class="floyd-slow"><text x="354" y="17" text-anchor="middle">slow</text><path d="M354 23 L389 39 l-6 -1 M389 39 l-3 -6"/></g>
+      <g class="floyd-fast"><text x="444" y="17" text-anchor="middle">fast</text><path d="M444 23 L409 39 l3 -6 M409 39 l6 -1"/></g>
+      <text class="floyd-small" x="399" y="101" text-anchor="end" dx="-9">meet</text>
+    </svg>
+    <table class="floyd-trace" aria-label="Cyclic pointer trace"><thead><tr><th scope="col">Step</th><th scope="col" class="slow-key">Slow</th><th scope="col" class="fast-key">Fast</th></tr></thead><tbody><tr><td>0</td><td>A</td><td>A</td></tr><tr><td>1</td><td>B</td><td>C</td></tr><tr><td>2</td><td>C</td><td>E</td></tr><tr class="trace-final"><td>3</td><td>D</td><td>D</td></tr></tbody></table>
+    <p class="floyd-result">Result: cycle detected — slow and fast meet at D.</p>
+  </section>
+  <figcaption id="two-roads-figure-caption">Different speeds, the same destination — not because one wins, but because the path repeats.</figcaption>
+</figure>
+<p>That idea made me think about life. If life were a straight line with a clear finish, then measuring who is ahead or behind might feel meaningful. If life moves in cycles instead, through birth, living, death, and renewal, those comparisons lose their weight. People move at different speeds and follow different rhythms, yet we are all traveling within the same cycle.</p>
+<p>In that sense, the hare and the tortoise are not really rivals. They are just two witnesses to the same repeating journey, brought together by the shape of the path rather than a competition. I find something comforting in that. In a world that moves in cycles, we do not have to prove our pace. We are already in motion, and along a looping path, crossing paths with others is not just luck. Sooner or later, it is bound to happen.</p>
+</div>
+<div aria-hidden="true" class="letter-end"><span></span>❦<span></span></div>
+<a class="letter-back" href="{{route:letters}}#letter-card-where-two-paths-meet">← Back to Unsent Letters</a>
+</article>
