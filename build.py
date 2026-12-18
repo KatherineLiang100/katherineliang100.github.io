@@ -109,7 +109,7 @@ def render_pronunciation(content, data, verified, route_id):
     )
     if verified:
         editorial_note = (
-            '此為現代臺灣國語讀音。燕王名「倓」讀ㄊㄢˊ（tán），取教育部辭典字音；'
+            '讀音參照教育部《重編國語辭典修訂本》，並依文義校訂。燕王名「倓」在本篇讀ㄊㄢˊ（tán）;'
             '<a href="https://zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷180">胡三省音注</a>'
             '於此名注「徒甘翻」，「燕」注「因肩翻」（今讀ㄧㄢ，yān）。'
             if yan else
