@@ -95,11 +95,13 @@ def render_pronunciation(content, data, verified, route_id):
         '<button type="button" data-pronunciation-option="zhuyin" aria-pressed="false">'
         '<span lang="zh-Hant">注音</span> Zhuyin</button>'
         '<button type="button" data-pronunciation-option="pinyin" aria-pressed="false">'
-        '<span lang="zh-Hant">拼音</span> Pinyin</button></div>'
+        '<span lang="zh-Hant">拼音</span> Pinyin</button></div>'    
         '<p id="yue-pronunciation-help">Choose Zhuyin (Bopomofo) or Hanyu Pinyin to display Mandarin '
-        'pronunciation annotations. Both systems follow the same Taiwanese Mandarin readings.'
-        '<br><span lang="zh-Hant">可選擇注音符號或漢語拼音輔助閱讀，兩者皆以臺灣教育部國語辭典所載讀音為參考。</span> '
-        '<a href="https://dict.revised.moe.edu.tw/search.jsp?md=1" lang="zh-Hant">教育部《重編國語辭典修訂本》</a></p>'
+        'pronunciation annotations. Both systems use the same readings, based primarily on '
+        'Taiwan’s Ministry of Education dictionary.'
+        '<br><span lang="zh-Hant">可選擇注音符號或漢語拼音輔助閱讀，兩者均依相同讀音標示，'
+        '主要參照臺灣教育部《重編國語辭典修訂本》，並依文義校訂。</span> '
+        '<a href="https://dict.revised.moe.edu.tw/" lang="zh-Hant">教育部《重編國語辭典修訂本》</a></p>'
         '</div>'
     )
     content = content.replace("<!-- pronunciation-controls -->", controls)
@@ -107,10 +109,12 @@ def render_pronunciation(content, data, verified, route_id):
         "<!-- pronunciation-data -->",
         f'<script type="application/json" data-pronunciation-data>{payload}</script>',
     )
+    
     if verified:
         editorial_note = (
-            '讀音參照教育部《重編國語辭典修訂本》，並依文義校訂。燕王名「倓」在本篇讀ㄊㄢˊ（tán）;'
-            '<a href="https://zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷180">胡三省音注</a>'
+            '燕王名「倓」在本篇讀ㄊㄢˊ（tán）；'
+            '<a href="https://zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷180">'
+            '胡三省《資治通鑑》卷一八〇音注</a>'
             '於此名注「徒甘翻」，「燕」注「因肩翻」（今讀ㄧㄢ，yān）。'
             if yan else
             '越王名「侗」在本篇讀ㄊㄨㄥˊ（tóng）；'
@@ -119,11 +123,14 @@ def render_pronunciation(content, data, verified, route_id):
         )
         content = content.replace(
             "<!-- pronunciation-attribution -->",
-            '<p class="pronunciation-attribution" lang="zh-Hant" hidden>讀音參照教育部'
-            '<a href="https://dict.revised.moe.edu.tw/">《重編國語辭典修訂本》</a>，並依文義校訂。'
+            '<p class="pronunciation-attribution" lang="zh-Hant" hidden>'
+            '讀音以臺灣教育部'
+            '<a href="https://dict.revised.moe.edu.tw/">《重編國語辭典修訂本》</a>'
+            '為主要參考，並依文義校訂。'
             f'{editorial_note}</p>',
         )
     return content
+
 
 
 def metadata(route, site_url):
