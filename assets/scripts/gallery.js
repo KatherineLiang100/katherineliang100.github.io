@@ -20,10 +20,24 @@ languageButtons.forEach(button=>button.addEventListener('click',()=>{
  try{localStorage.setItem(languageKey,mode);}catch{}
  window.siteAnalytics?.track?.('gallery-language-'+mode);
 }));
-let index=0;const lb=document.getElementById('lightbox');const open=(n)=>{index=(n+p.length)%p.length;const a=p[index];const image=document.querySelector(`#gallery .plate[data-id="${a.id}"] img`);document.getElementById('lightbox-img').src=image.src;document.getElementById('lightbox-img').alt=a.en;document.getElementById('lb-index').textContent=`PLATE ${String(index+1).padStart(2,'0')} / 圖${['一','二','三','四','五','六','七','八','九','十'][index]}`;document.getElementById('lb-zh').textContent=a.cn;document.getElementById('lb-en').textContent=a.en;document.getElementById('lb-description').textContent=a.expanded;document.getElementById('lb-english').textContent=a.expanded_en;document.getElementById('lb-counter').textContent=`${String(index+1).padStart(2,'0')} / 10`;const related=document.getElementById('gallery-companion-link');const root=document.getElementById('gallery');related.href=a.id==='twoprinces'?root.dataset.yanLink:(['empress','guanggao','court'].includes(a.id)?root.dataset.suiLink:root.dataset.yanLink);related.textContent=a.id==='twoprinces'?'Read Rhapsody on the Prince of Yan →':(['empress','guanggao','court'].includes(a.id)?'Explore the Sui Music Collection →':'Read Rhapsody on the Prince of Yan →');lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.classList.add('has-modal');};const close=()=>{lb.classList.remove('open');lb.setAttribute('aria-hidden','true');document.body.classList.remove('has-modal');};document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>open(+b.dataset.open)));document.getElementById('close').addEventListener('click',close);document.getElementById('prev').addEventListener('click',()=>open(index-1));document.getElementById('next').addEventListener('click',()=>open(index+1));lb.addEventListener('click',e=>{if(e.target===lb)close()});document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')open(index-1);if(e.key==='ArrowRight')open(index+1)});
-})();
+let index=0;const lb=document.getElementById('lightbox');const open=(n)=>{index=(n+p.length)%p.length;const a=p[index];const image=document.querySelector(`#gallery .plate[data-id="${a.id}"] img`);document.getElementById('lightbox-img').src=image.src;document.getElementById('lightbox-img').alt=a.en;document.getElementById('lb-index').textContent=`PLATE ${String(index+1).padStart(2,'0')} / 圖${['一','二','三','四','五','六','七','八','九','十'][index]}`;document.getElementById('lb-zh').textContent=a.cn;document.getElementById('lb-en').textContent=a.en;document.getElementById('lb-description').textContent=a.expanded;document.getElementById('lb-english').textContent=a.expanded_en;document.getElementById('lb-counter').textContent=`${String(index+1).padStart(2,'0')} / 10`;const related=document.getElementById('gallery-companion-link');const root=document.getElementById('gallery');related.href=a.id==='twoprinces'?root.dataset.yanLink:(['empress','guanggao','court'].includes(a.id)?root.dataset.suiLink:root.dataset.yanLink);related.textContent=a.id==='twoprinces'?'Read Rhapsody on the Prince of Yan →':(['empress','guanggao','court'].includes(a.id)?'Explore the Sui Music Collection →':'Read Rhapsody on the Prince of Yan →');lb.classList.add('open');lb.setAttribute('aria-hidden','false');document.body.classList.add('has-modal');};const close=()=>{lb.classList.remove('open');lb.setAttribute('aria-hidden','true');document.body.classList.remove('has-modal');};document.querySelectorAll('[data-open]').forEach(button => {
+  button.addEventListener('click', () => {
+    const plate = button.closest('.plate');
 
-(()=>{'use strict';
+    if (plate && !plate.classList.contains('featured-exhibition')) {
+      const targetIndex = p.findIndex(
+        item => item.id === plate.dataset.id
+      );
+
+      if (targetIndex !== -1) {
+        open(targetIndex);
+        return;
+      }
+    }
+
+    open(Number(button.dataset.open));
+  });
+});document.getElementById('close').addEventListener('click',close);document.getElementById('prev').addEventListener('click',()=>open(index-1));document.getElementById('next').addEventListener('click',()=>open(index+1));lb.addEventListener('click',e=>{if(e.target===lb)close()});document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')open(index-1);if(e.key==='ArrowRight')open(index+1)});
 const slides=[{plate:0},{plate:8},{plate:9}];
 const root=document.querySelector('.featured-exhibition');
 const stage=root.querySelector('.featured-stage');
@@ -42,9 +56,9 @@ function show(n){
  document.getElementById('featured-cn').textContent=slide.cn;
  document.getElementById('featured-en').textContent=slide.en;
  document.getElementById('featured-zh').textContent=slide.zh;
-  document.getElementById('featured-en-description').textContent=slide.english;
- imageButton.dataset.open=String(slide.plate);
- noteButton.dataset.open=String(slide.plate);
+ document.getElementById('featured-en-description').textContent=slide.english;
+ imageButton.dataset.open=String(slides[current].plate);
+ noteButton.dataset.open=String(slides[current].plate);
  imageButton.setAttribute('aria-label','Enlarge featured photograph: '+slide.en);
 }
 function resetTimer(){clearInterval(timer);if(!paused&&!reduced.matches)timer=setInterval(()=>{

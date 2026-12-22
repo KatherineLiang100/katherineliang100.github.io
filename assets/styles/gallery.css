@@ -458,18 +458,24 @@ body.gallery-route {
 }
 .gallery-route .gallery-focus-heading span:last-child { color: var(--museum-low); }
 .gallery-route .plate--yuwen {
-  display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(285px, .68fr);
-  column-gap: clamp(28px, 5.5vw, 95px); align-items: center;
+  display: grid;
+  grid-template-columns: minmax(0, .95fr) minmax(285px, 1.05fr);
+  column-gap: clamp(28px, 4.5vw, 72px);
+  align-items: center;
 }
 .gallery-route .plate--yuwen .artwork { min-width: 0; }
 .gallery-route .plate--yuwen .artwork img {
-  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
 }
 .gallery-route .plate--yuwen .placard {
   min-width: 0; padding: 25px 0; border-top: 1px solid var(--museum-line);
 }
 .gallery-route .plate--yuwen .plate-description { max-width: 510px; }
-@media (max-width: 900px) {
+@media (max-width: 620px) {
   .gallery-route .plate--yuwen {
     grid-template-columns: minmax(0, 1fr); row-gap: 17px;
   }
@@ -478,5 +484,4 @@ body.gallery-route {
 @media (max-width: 620px) {
   .gallery-route .gallery-focus { margin-top: 57px; padding-top: 17px; }
   .gallery-route .gallery-focus-heading { margin-bottom: 18px; }
-  .gallery-route .plate--yuwen .artwork img { aspect-ratio: 1.55; }
 }
