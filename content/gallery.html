@@ -1,5 +1,5 @@
 <!-- The Visual Archive · exhibition no. 01. Content and images remain original. -->
-<section class="archive" id="gallery" data-yan-link="{{route:reader-yan}}" data-yue-link="{{route:reader}}" data-sui-link="{{route:sui}}">
+<section class="archive" id="gallery" data-gallery-language="both" data-yan-link="{{route:reader-yan}}" data-yue-link="{{route:reader}}" data-sui-link="{{route:sui}}">
   <div class="archive-mastline" aria-label="Exhibition information">
     <span>BETWEEN POEMS &amp; PROGRAMMING <span class="mastline-cross" aria-hidden="true">✳</span> AN ILLUSTRATED ARCHIVE</span>
     <span>THE HOUSE OF YANG <span aria-hidden="true">/</span> EST. 2026</span>
@@ -12,7 +12,17 @@
       <div class="intro-han" lang="zh-Hant">影像錄</div>
       <p class="intro-lede">Lives imagined through literature, history, and the moving image.</p>
       <p class="intro-description">A visual companion to the <em>Sui Music Collection</em>: portraits and moments drawn from the records, the rhapsodies, and the spaces between.</p>
-      <div class="intro-index" aria-label="Collection summary">
+      <div class="gallery-language" role="group" aria-label="Artwork description language">
+          <span class="gallery-language-label">CAPTION LANGUAGE</span>
+          <div class="gallery-language-options">
+            <button type="button" data-gallery-language-option="zh" aria-pressed="false" lang="zh-Hant">中文</button>
+            <span aria-hidden="true">·</span>
+            <button type="button" data-gallery-language-option="en" aria-pressed="false" lang="en">English</button>
+            <span aria-hidden="true">·</span>
+            <button type="button" data-gallery-language-option="both" aria-pressed="true" lang="en">Both</button>
+          </div>
+        </div>
+        <div class="intro-index" aria-label="Collection summary">
         <span class="intro-index-giant">09</span>
         <span>SELECTED PLATES<br>ONE HOUSE, MANY FATES</span>
       </div>
@@ -34,7 +44,10 @@
         <div class="featured-copy">
           <div class="featured-kicker"><span>FEATURED WORK</span><span class="featured-kicker-dash">/</span><span id="featured-count">01 / 03</span></div>
           <div class="plate-heading"><h3 id="featured-cn" lang="zh-Hant">楊廣與楊倓</h3><p class="plate-english" id="featured-en">Yang Guang &amp; Yang Tan</p></div>
-          <p class="plate-description" id="featured-zh" lang="zh-Hant">《隋書》記楊廣於諸孫中特所鍾愛楊倓，常置左右。廊下相視的一刻，與江都之夜孫兒求見而不得的結局，遙相呼應。</p>
+          <div class="plate-caption-copy">
+            <p class="plate-description plate-description--zh" id="featured-zh" lang="zh-Hant">《隋書》記楊廣於諸孫中特所鍾愛楊倓，常置左右。廊下相視的一刻，與江都之夜孫兒求見而不得的結局，遙相呼應。</p>
+            <p class="plate-description plate-description--en" id="featured-en-description" lang="en">The Book of Sui recalls Yang Guang’s special affection for his grandson Yang Tan, whom he often kept at his side. Their quiet exchange beneath the corridor foreshadows the night at Jiangdu when the prince sought an audience but could not reach him.</p>
+          </div>
           <button class="read-note" id="featured-note" data-open="0" type="button">Read the curatorial note <span aria-hidden="true">↗</span></button>
         </div>
         <div class="featured-controls" aria-label="Featured slideshow controls">
@@ -69,7 +82,10 @@
   <figcaption class="placard">
     <div class="plate-meta"><span class="plate-number">02</span><span class="plate-meta-rule" aria-hidden="true"></span><span>COURT & KINSHIP</span></div>
     <div class="plate-heading"><h3 lang="zh-Hant">楊廣與蕭皇后</h3><p class="plate-english" lang="en">Yang Guang &amp; Empress Xiao</p></div>
-    <p class="plate-description" lang="zh-Hant">楊廣與蕭皇后歷經江都之變，生死相隔。畫中帝后終於重逢，並肩立於春苑之中。昔日宮闕已成往事，唯願此後再無兵戈離亂，得以長相廝守。</p>
+    <div class="plate-caption-copy">
+    <p class="plate-description plate-description--zh" lang="zh-Hant">楊廣與蕭皇后歷經江都之變，生死相隔。畫中帝后終於重逢，並肩立於春苑之中。昔日宮闕已成往事，唯願此後再無兵戈離亂，得以長相廝守。</p>
+    <p class="plate-description plate-description--en" lang="en">Separated by death after the upheaval at Jiangdu, Yang Guang and Empress Xiao meet again in an imagined afterlife. Together in a spring garden, they are free at last from war and parting.</p>
+  </div>
     <button class="read-note" type="button" data-open="1">Read the curatorial note <span aria-hidden="true">↗</span></button>
   </figcaption>
 </figure>
@@ -81,19 +97,25 @@
   <figcaption class="placard">
     <div class="plate-meta"><span class="plate-number">03</span><span class="plate-meta-rule" aria-hidden="true"></span><span>COURT & KINSHIP</span></div>
     <div class="plate-heading"><h3 lang="zh-Hant">楊廣與趙王楊杲</h3><p class="plate-english" lang="en">Yang Guang &amp; Yang Gao</p></div>
-    <p class="plate-description" lang="zh-Hant">父子相依的殿內片刻，因江都之變中父子俱難的後事，愈顯短暫。</p>
+    <div class="plate-caption-copy">
+    <p class="plate-description plate-description--zh" lang="zh-Hant">父子相依的殿內片刻，因江都之變中父子俱難的後事，愈顯短暫。</p>
+    <p class="plate-description plate-description--en" lang="en">A quiet moment between father and son becomes all the more fleeting in light of the deaths of Yang Guang and Prince Yang Gao during the coup at Jiangdu.</p>
+  </div>
     <button class="read-note" type="button" data-open="2">Read the curatorial note <span aria-hidden="true">↗</span></button>
   </figcaption>
 </figure>
-<figure class="plate plate--twoprinces" data-id="twoprinces" data-cat="the-two-capitals">
+<figure class="plate plate--twoprinces" data-id="twoprinces" data-cat="brothers-reunited">
   <button type="button" class="artwork" data-open="3" aria-label="Enlarge plate 04: Yang Tong &amp; Yang You">
     <img src="{{asset}}gallery/yang-tong-yang-you.webp" alt="An AI-assisted reconstruction: Yang Tong &amp; Yang You" width="2048" height="1152" loading="lazy" decoding="async">
     <span class="zoom-cue" aria-hidden="true">VIEW PLATE <span>↗</span></span>
   </button>
   <figcaption class="placard">
-    <div class="plate-meta"><span class="plate-number">04</span><span class="plate-meta-rule" aria-hidden="true"></span><span>THE TWO CAPITALS</span></div>
+    <div class="plate-meta"><span class="plate-number">04</span><span class="plate-meta-rule" aria-hidden="true"></span><span>BROTHERS REUNITED</span></div>
     <div class="plate-heading"><h3 lang="zh-Hant">楊侗與楊侑</h3><p class="plate-english" lang="en">Yang Tong &amp; Yang You</p></div>
-    <p class="plate-description" lang="zh-Hant">楊侗、楊侑與燕王楊倓同為元德太子楊昭之子。三兄弟皆早逝於隋末亂世。畫中二人於身後重逢，亦將與兄長楊倓同聚淨土，從此不復有骨肉離散之悲。</p>
+    <div class="plate-caption-copy">
+    <p class="plate-description plate-description--zh" lang="zh-Hant">楊侗、楊侑與燕王楊倓同為元德太子楊昭之子。三兄弟皆早逝於隋末亂世。畫中二人於身後重逢，亦將與兄弟楊倓同聚淨土，從此不復有骨肉離散之悲。</p>
+    <p class="plate-description plate-description--en" lang="en">Yang Tong, Yang You, and Yang Tan were all sons of Crown Prince Yang Zhao. All three died young amid the fall of the Sui. Here, the two brothers meet beyond death, and will be reunited with Yang Tan in the Pure Land, free at last from separation.</p>
+  </div>
     <button class="read-note" type="button" data-open="3">Read the curatorial note <span aria-hidden="true">↗</span></button>
   </figcaption>
 </figure>
@@ -105,7 +127,10 @@
   <figcaption class="placard">
     <div class="plate-meta"><span class="plate-number">05</span><span class="plate-meta-rule" aria-hidden="true"></span><span>THE LAST NIGHT</span></div>
     <div class="plate-heading"><h3 lang="zh-Hant">梁公蕭鉅</h3><p class="plate-english" lang="en">Xiao Ju, Duke of Liang</p></div>
-    <p class="plate-description" lang="zh-Hant">蕭皇后之侄。江都變起，他與燕王楊倓等人同從芳林門側水竇入宮，試圖將警訊傳到楊廣面前，終未得見。</p>
+    <div class="plate-caption-copy">
+    <p class="plate-description plate-description--zh" lang="zh-Hant">蕭皇后之侄。江都變起，他與燕王楊倓等人同從芳林門側水竇入宮，試圖將警訊傳到楊廣面前，終未得見。</p>
+    <p class="plate-description plate-description--en" lang="en">A nephew of Empress Xiao. As the coup unfolded at Jiangdu, he entered the palace with Yang Tan and others through a water passage beside Fanglin Gate, hoping to warn Yang Guang, but never reached him.</p>
+  </div>
     <button class="read-note" type="button" data-open="4">Read the curatorial note <span aria-hidden="true">↗</span></button>
   </figcaption>
 </figure>
@@ -117,7 +142,10 @@
   <figcaption class="placard">
     <div class="plate-meta"><span class="plate-number">06</span><span class="plate-meta-rule" aria-hidden="true"></span><span>CEREMONY</span></div>
     <div class="plate-heading"><h3 lang="zh-Hant">殿上朝會</h3><p class="plate-english" lang="en">An Imperial Audience</p></div>
-    <p class="plate-description" lang="zh-Hant">百官列班，楊廣御座，燕王楊倓侍立一側。莊重的朝儀之內，仍可見祖孫「常置左右」的親近。</p>
+    <div class="plate-caption-copy">
+    <p class="plate-description plate-description--zh" lang="zh-Hant">百官列班，楊廣御座，燕王楊倓侍立一側。莊重的朝儀之內，仍可見祖孫「常置左右」的親近。</p>
+    <p class="plate-description plate-description--en" lang="en">Officials stand in ordered ranks as Yang Guang presides, with his grandson Yang Tan at his side. Within the solemn ceremony, their closeness recalls the historical record that the prince was often kept near his grandfather.</p>
+  </div>
     <button class="read-note" type="button" data-open="5">Read the curatorial note <span aria-hidden="true">↗</span></button>
   </figcaption>
 </figure></div>
@@ -147,7 +175,10 @@
   <figcaption class="placard">
     <div class="plate-meta"><span class="plate-number">07</span><span class="plate-meta-rule" aria-hidden="true"></span><span>MOURNING</span></div>
     <div class="plate-heading"><h3 lang="zh-Hant">家廟思母</h3><p class="plate-english" lang="en">Yang Tan at the Family Altar</p></div>
-    <p class="plate-description" lang="zh-Hant">楊倓來到家廟追念早逝的母親。《隋書》記他每逢母親忌日，未嘗不流涕嗚咽；此景讓那句簡短的記載有了獨處的時刻。</p>
+    <div class="plate-caption-copy">
+    <p class="plate-description plate-description--zh" lang="zh-Hant">楊倓來到家廟追念早逝的母親。《隋書》記他每逢母親忌日，未嘗不流涕嗚咽；此景讓那句簡短的記載有了獨處的時刻。</p>
+    <p class="plate-description plate-description--en" lang="en">Yang Tan visits the family shrine to remember his mother, who died young. The Book of Sui recounts that he wept on every anniversary of her death; here, that brief record becomes a moment of private grief.</p>
+  </div>
     <button class="read-note" type="button" data-open="6">Read the curatorial note <span aria-hidden="true">↗</span></button>
   </figcaption>
 </figure>
@@ -159,7 +190,10 @@
   <figcaption class="placard">
     <div class="plate-meta"><span class="plate-number">08</span><span class="plate-meta-rule" aria-hidden="true"></span><span>THE PURE LAND</span></div>
     <div class="plate-heading"><h3 lang="zh-Hant">慈顏如昔</h3><p class="plate-english" lang="en">The Mother He Remembered</p></div>
-    <p class="plate-description" lang="zh-Hant">這是淨土的重逢，不是生前的春遊。大劉良娣仍以楊倓幼年記憶中的年輕容顏出現，將花枝遞給已經長大的兒子。</p>
+    <div class="plate-caption-copy">
+    <p class="plate-description plate-description--zh" lang="zh-Hant">這是淨土的重逢，不是生前的春遊。大劉良娣仍以楊倓幼年記憶中的年輕容顏出現，將花枝遞給已經長大的兒子。</p>
+    <p class="plate-description plate-description--en" lang="en">This is a reunion in the Pure Land, not a spring outing in life. Lady Liu appears with the youthful face Yang Tan remembered from childhood, offering a flowering branch to her grown son.</p>
+  </div>
     <button class="read-note" type="button" data-open="7">Read the curatorial note <span aria-hidden="true">↗</span></button>
   </figcaption>
 </figure></div>
@@ -171,7 +205,10 @@
   <figcaption class="placard">
     <div class="plate-meta"><span class="plate-number">09</span><span class="plate-meta-rule" aria-hidden="true"></span><span>THE PURE LAND</span></div>
     <div class="plate-heading"><h3 lang="zh-Hant">骨肉重圓</h3><p class="plate-english" lang="en">The Family Reunited</p></div>
-    <p class="plate-description" lang="zh-Hant">楊昭二十三歲而逝，大劉良娣亦早終。雙親的年輕容貌正是有意的安排：在《江都燕王賦》佛願中，一家三口終於越過生死，再度相聚。</p>
+    <div class="plate-caption-copy">
+    <p class="plate-description plate-description--zh" lang="zh-Hant">楊昭二十三歲而逝，大劉良娣亦早終。雙親的年輕容貌正是有意的安排：在《江都燕王賦》佛願中，一家三口終於越過生死，再度相聚。</p>
+    <p class="plate-description plate-description--en" lang="en">Yang Zhao died at twenty-three, and Lady Liu also died young. Their youthful appearances are deliberate: in the Buddhist closing prayer of Rhapsody on the Prince of Yan, the family of three is reunited beyond death.</p>
+  </div>
     <button class="read-note" type="button" data-open="8">Read the curatorial note <span aria-hidden="true">↗</span></button>
   </figcaption>
 </figure></div>

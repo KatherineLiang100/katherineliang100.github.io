@@ -392,3 +392,53 @@ body.gallery-route {
   .gallery-route .intro-index { display: none; }
   .gallery-route .featured-frame { margin-top: 30px; }
 }
+
+/* Exhibition-wide caption language: bilingual by default, restrained by design. */
+.gallery-route .gallery-language {
+ display: flex; align-items: baseline; flex-wrap: wrap; gap: 8px 17px;
+ border-top: 1px solid var(--museum-line); margin-top: 28px; padding-top: 16px;
+}
+.gallery-route .gallery-language-label {
+ color: var(--museum-low); font: 600 9px/1.6 var(--museum-small);
+ letter-spacing: .18em;
+}
+.gallery-route .gallery-language-options { display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; }
+.gallery-route .gallery-language-options > span { color: var(--museum-low); font: 12px/1 var(--museum-roman); }
+.gallery-route .gallery-language-options button {
+ appearance: none; background: transparent; cursor: pointer; color: var(--museum-muted);
+ border: 0; border-bottom: 1px solid transparent; padding: 2px 0 5px;
+ font: 400 14px/1.4 var(--museum-roman); transition: color .2s ease, border-color .2s ease;
+}
+.gallery-route .gallery-language-options button[lang="zh-Hant"] { font-family: var(--museum-han); }
+.gallery-route .gallery-language-options button:hover,
+.gallery-route .gallery-language-options button:focus-visible { color: var(--museum-ivory); }
+.gallery-route .gallery-language-options button[aria-pressed="true"] {
+ color: var(--museum-bronze); border-bottom-color: var(--museum-bronze);
+}
+.gallery-route .plate-caption-copy { min-width: 0; }
+.gallery-route .plate-description--en {
+ color: #b6aa97; font: italic 400 clamp(16px,1.28vw,19px)/1.53 var(--museum-roman);
+ letter-spacing: 0;
+}
+.gallery-route .archive[data-gallery-language="both"] .plate-description--en {
+ border-left: 1px solid #554b3c; padding-left: 14px; margin-top: 13px;
+}
+.gallery-route .archive[data-gallery-language="zh"] .plate-description--en,
+.gallery-route .archive[data-gallery-language="zh"] .lightbox-en,
+.gallery-route .archive[data-gallery-language="en"] .plate-description--zh,
+.gallery-route .archive[data-gallery-language="en"] .lightbox-zh { display: none; }
+.gallery-route .archive[data-gallery-language="en"] .plate-description--en { margin-top: 12px; }
+/* The final plate has a three-column caption; both translations belong in one column. */
+.gallery-route .final-work > .plate .plate-caption-copy { grid-column: 3; }
+.gallery-route .final-work > .plate .plate-description--en { margin-top: 13px; }
+@media (min-width: 621px) and (max-width: 900px) {
+ .gallery-route .intro-editorial .gallery-language { grid-column: 2; }
+}
+@media (max-width: 900px) {
+ .gallery-route .final-work > .plate .plate-caption-copy { grid-column: 2; margin-top: 13px; }
+}
+@media (max-width: 620px) {
+ .gallery-route .gallery-language { margin-top: 23px; padding-top: 13px; }
+ .gallery-route .plate-description--en { font-size: 17px; line-height: 1.48; }
+ .gallery-route .final-work > .plate .plate-caption-copy { margin-top: 12px; }
+}
