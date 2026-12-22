@@ -163,7 +163,7 @@ def render_document(route_id, content, url, assets, site_url="", extra=""):
     title = (route["title"] + " | Katherine Liang") if route_id != "home" else (
         "Katherine Liang | " + route["title"]
     )
-    return DOCUMENT.format(
+    html = DOCUMENT.format(
         title=escape(title),
         description=escape(route["description"]),
         og_type="article" if route.get("parent") in {"letters", "sui"} else "website",
@@ -174,6 +174,8 @@ def render_document(route_id, content, url, assets, site_url="", extra=""):
         content=content,
         extra=extra,
     )
+    # Only the visual archive uses the dark viewing-room design.
+    return html.replace("<body>", '<body class="gallery-route">', 1) if route_id == "gallery" else html
 
 
 def analytics_configuration(site_url):
@@ -266,6 +268,9 @@ def build(output, site_url, manuscript, zhuyin_review=False):
         if analytics:
             head += "\n  " + analytics_tag(route)
         head += f'\n  <script defer src="{asset_root}scripts/{published_script}"></script>'
+        if route_id == "gallery":
+            head += f'\n  <link rel="stylesheet" href="{asset_root}styles/gallery.css">'
+            head += f'\n  <script defer src="{asset_root}scripts/gallery.js"></script>'
         body = render_content(route_id, url, asset_root, manuscript, zhuyin_review)
         if manuscript and "<!-- manuscript -->" in read(CONTENT / route["content"]):
             path.parent.mkdir(parents=True, exist_ok=True)
