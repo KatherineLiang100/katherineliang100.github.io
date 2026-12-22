@@ -442,3 +442,41 @@ body.gallery-route {
  .gallery-route .plate-description--en { font-size: 17px; line-height: 1.48; }
  .gallery-route .final-work > .plate .plate-caption-copy { margin-top: 12px; }
 }
+
+/* Jiangdu witness: a deliberately distinct editorial portrait, without
+   disturbing the existing five-plate court grid. */
+.gallery-route .gallery-focus {
+  margin-top: clamp(76px, 8vw, 125px);
+  border-top: 1px solid var(--museum-line);
+  padding-top: 20px;
+}
+.gallery-route .gallery-focus-heading {
+  display: flex; justify-content: space-between; flex-wrap: wrap; gap: 9px 24px;
+  color: var(--museum-bronze);
+  font: 600 9px/1.65 var(--museum-small); letter-spacing: .20em;
+  margin-bottom: 25px;
+}
+.gallery-route .gallery-focus-heading span:last-child { color: var(--museum-low); }
+.gallery-route .plate--yuwen {
+  display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(285px, .68fr);
+  column-gap: clamp(28px, 5.5vw, 95px); align-items: center;
+}
+.gallery-route .plate--yuwen .artwork { min-width: 0; }
+.gallery-route .plate--yuwen .artwork img {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover;
+}
+.gallery-route .plate--yuwen .placard {
+  min-width: 0; padding: 25px 0; border-top: 1px solid var(--museum-line);
+}
+.gallery-route .plate--yuwen .plate-description { max-width: 510px; }
+@media (max-width: 900px) {
+  .gallery-route .plate--yuwen {
+    grid-template-columns: minmax(0, 1fr); row-gap: 17px;
+  }
+  .gallery-route .plate--yuwen .placard { padding: 20px 0 0; }
+}
+@media (max-width: 620px) {
+  .gallery-route .gallery-focus { margin-top: 57px; padding-top: 17px; }
+  .gallery-route .gallery-focus-heading { margin-bottom: 18px; }
+  .gallery-route .plate--yuwen .artwork img { aspect-ratio: 1.55; }
+}
