@@ -230,6 +230,18 @@ def build(output, site_url, manuscript, zhuyin_review=False):
         published_name = f"{source.stem}-{sha256(data).hexdigest()[:12]}.css"
         (style_dir / published_name).write_bytes(data)
         published_styles.append(published_name)
+    gallery_assets = {}
+
+    for folder, filename in (
+        ("styles", "gallery.css"),
+        ("scripts", "gallery.js"),
+    ):
+        source = output / "assets" / folder / filename
+        data = source.read_bytes()
+        version = sha256(data).hexdigest()[:12]
+        published_name = f"{source.stem}-{version}{source.suffix}"
+        source.with_name(published_name).write_bytes(data)
+        gallery_assets[filename] = published_name
     # Changing the collection or reader must also refresh its navigation URLs.
     edition_dependencies = script_data + "\n".join(published_styles).encode()
     route_versions = {
@@ -239,6 +251,11 @@ def build(output, site_url, manuscript, zhuyin_review=False):
         ).hexdigest()[:12]
         for key in ("sui", "reader", "reader-yan", "letters")
     }
+    route_versions["gallery"] = sha256(
+        (CONTENT / ROUTES["gallery"]["content"]).read_bytes()
+        + edition_dependencies
+        + "\n".join(gallery_assets.values()).encode()
+    ).hexdigest()[:12]
     for route_id, route in ROUTES.items():
         path = output / route["path"] / "index.html"
         if route_id == "notebook":
@@ -269,8 +286,8 @@ def build(output, site_url, manuscript, zhuyin_review=False):
             head += "\n  " + analytics_tag(route)
         head += f'\n  <script defer src="{asset_root}scripts/{published_script}"></script>'
         if route_id == "gallery":
-            head += f'\n  <link rel="stylesheet" href="{asset_root}styles/gallery.css">'
-            head += f'\n  <script defer src="{asset_root}scripts/gallery.js"></script>'
+            head += f'\n  <link rel="stylesheet" href="{asset_root}styles/{gallery_assets["gallery.css"]}">'
+            head += f'\n  <script defer src="{asset_root}scripts/{gallery_assets["gallery.js"]}"></script>'
         body = render_content(route_id, url, asset_root, manuscript, zhuyin_review)
         if manuscript and "<!-- manuscript -->" in read(CONTENT / route["content"]):
             path.parent.mkdir(parents=True, exist_ok=True)
