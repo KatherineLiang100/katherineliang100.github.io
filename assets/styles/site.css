@@ -274,3 +274,22 @@ a.volume:focus-visible {
 #yue-reader[data-mode="chinese-parallel"] .passage:not(.note-passage) .chinese {
   padding-block: clamp(10px, 1.6vw, 20px);
 }
+
+/* Sons of High Houses — series status */
+#sons .series-status {
+  margin: 16px 0 28px;
+}
+
+#sons .series-status span {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #b7a589;
+}
+
+#sons .series-status p {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  font-style: italic;
+  opacity: 0.8;
+}
