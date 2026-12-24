@@ -8,7 +8,9 @@
   --jade: #192d30;
   --serif: Georgia, "Times New Roman", serif;
 }
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 body {
@@ -26,24 +28,26 @@ button {
   cursor: pointer;
 }
 header {
-  height: 78px;
+  min-height: 78px;
   border-bottom: 1px solid var(--line);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 max(5vw, 24px);
-  gap: 20px;
+  padding: 14px max(48px, calc((100% - 1084px) / 2));
+  gap: 24px;
 }
 header .brand {
-  font-size: 23px;
-  letter-spacing: 0.015em;
+  font-size: 25px;
+  letter-spacing: 0.01em;
   text-decoration: none;
   white-space: nowrap;
 }
 nav {
   display: flex;
-  gap: 23px;
+  gap: 16px;
+  row-gap: 8px;
   align-items: center;
+  justify-content: flex-end;
   flex-wrap: wrap;
 }
 nav button {
@@ -51,11 +55,12 @@ nav button {
   border: 0;
   padding: 6px 0;
   font:
-    11px Arial,
+    13px Arial,
     sans-serif;
   text-transform: uppercase;
-  letter-spacing: 1.5px;
+  letter-spacing: 0.7px;
   color: var(--muted);
+  white-space: nowrap;
 }
 nav button.active {
   color: var(--ink);
@@ -155,11 +160,14 @@ p {
 }
 .hero-art .art-caption {
   position: absolute;
-  bottom: 12px;
-  right: 15px;
-  font: 9px Arial;
-  letter-spacing: 1.5px;
+  bottom: 8.5%;
+  right: 6.5%;
+  font-family: Arial, sans-serif;
+  font-size: clamp(7.5px, 1vw, 10px);
+  line-height: 1;
+  letter-spacing: clamp(0.6px, 0.14vw, 1.4px);
   color: #eee8d8;
+  pointer-events: none;
 }
 .sectionhead {
   display: flex;
@@ -639,12 +647,13 @@ p {
 .dark .notice a:hover {
   text-decoration: underline;
 }
-@media (max-width: 760px) {
+ @media (max-width: 760px) {
   header {
+    min-height: 0;
     height: auto;
     align-items: flex-start;
     flex-direction: column;
-    padding: 20px 24px;
+    padding: 20px 22px;
     gap: 12px;
   }
   .yue-portrait-hero {
@@ -655,7 +664,8 @@ p {
     font-size: 16px;
   }
   nav {
-    gap: 15px;
+    gap: 14px;
+    justify-content: flex-start;
   }
   .wrap {
     padding: 25px 22px 40px;
@@ -2616,7 +2626,9 @@ p {
 }
 #reader .yue-sources {
   padding: 30px 0 2px;
-  margin-inline: calc(var(--edition-references-inset) - var(--reader-inline-inset));
+  margin-inline: calc(
+    var(--edition-references-inset) - var(--reader-inline-inset)
+  );
 }
 #reader .yue-sources h3 {
   font-size: clamp(22px, 3vw, 28px);
@@ -2668,7 +2680,9 @@ p {
   min-width: 0;
 }
 #reader .yue-sources :is(.source-title, .source-detail) {
-  font-family: Georgia, "Times New Roman", "Archive Serif TC", "Noto Serif CJK TC", "Songti TC", PMingLiU, serif;
+  font-family:
+    Georgia, "Times New Roman", "Archive Serif TC", "Noto Serif CJK TC",
+    "Songti TC", PMingLiU, serif;
 }
 #reader .source-title {
   display: block;
@@ -3166,6 +3180,7 @@ p {
 #reader .yue-portrait-hero figcaption strong {
   color: #c8bea9;
 }
+
 /* Sons of High Houses — editorial portrait catalogue */
 #sons .people {
   display: grid;
@@ -3174,7 +3189,6 @@ p {
   column-gap: clamp(24px, 4vw, 48px);
   row-gap: 48px;
 }
-
 #sons .person {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -3187,61 +3201,52 @@ p {
   border-bottom: 1px solid #d5c4a52e;
   border-radius: 0;
 }
-
 #sons .person h3 {
   font-size: clamp(22px, 2.4vw, 30px);
   line-height: 1.2;
   min-height: 0;
   margin: 10px 0;
 }
-
 #sons .person .eyebrow {
   font-size: 11px;
   letter-spacing: 0.15em;
   line-height: 1.5;
 }
-
 #sons .person p {
   font-size: 16px;
   line-height: 1.65;
 }
-
 #sons .person > div:nth-child(2) {
   padding: 0;
 }
-
 @media (max-width: 950px) and (min-width: 761px) {
   #sons .people {
     gap: 32px 24px;
   }
 }
-
 @media (max-width: 760px) {
   #sons .people {
     grid-template-columns: minmax(0, 1fr);
     gap: 32px;
   }
-
   #sons .person {
     gap: 16px;
     padding-bottom: 24px;
   }
 }
+
 /* Sons of High Houses — cycle heading */
 #sons .cycle-heading {
   margin: 36px 0 20px;
 }
-
 #sons .cycle-heading .eyebrow {
   margin-bottom: 10px;
 }
-
 #sons .cycle-heading h2 {
   font-size: clamp(28px, 3.2vw, 38px);
   font-weight: 400;
   line-height: 1.3;
 }
-
 #sons .cycle-heading h2 span {
   display: inline-block;
   margin-left: 14px;
@@ -3258,7 +3263,6 @@ p {
   line-height: 1.25;
   margin: 8px 0 16px;
 }
-
 #sons .person-name span {
   display: inline-block;
   margin-left: 10px;
@@ -3267,7 +3271,6 @@ p {
   color: #dbc49b;
   letter-spacing: 0.08em;
 }
-
 #sons .essay-title {
   font-size: clamp(19px, 2vw, 24px);
   font-weight: 400;
@@ -3277,52 +3280,340 @@ p {
 }
 
 /* Sons of High Houses — typography and readability */
-
 #sons .cycle-heading .eyebrow {
   font-size: 12px;
 }
-
 #sons .series-status span {
   font-size: 12px;
   color: #dbc49b;
 }
-
 #sons .series-status p {
   font-size: 16px;
   line-height: 1.7;
   color: #d5ccbc;
   opacity: 1;
 }
-
 #sons .person .eyebrow {
   font-size: 12px;
 }
-
 #sons .person p {
   font-size: 17px;
   line-height: 1.65;
   color: #d5ccbc;
   text-wrap: pretty;
 }
-
 #sons .criteria-heading small {
   font-size: 11px;
 }
-
 #sons .criterion-seal h3 {
   font-size: 18px;
 }
-
 #sons .criterion-seal p {
   font-size: 14px;
   color: #d5ccbc;
 }
-
 #sons .criteria-full summary {
   font-size: 15px;
 }
-
 #sons .notice {
   font-size: 13px;
   color: #c6bfb0;
+}
+
+/* ==================================================
+   HOME — HERO & AUTHOR'S PERSONAL INSCRIPTION
+   ================================================== */
+
+#home .hero {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: clamp(32px, 5vw, 80px);
+  position: relative;
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+#home .hero-copy {
+  min-width: 0;
+}
+#home .hero-art {
+  position: relative;
+  inset: auto;
+  transform: none;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  max-width: 550px;
+  aspect-ratio: auto;
+  justify-self: end;
+  align-self: center;
+  padding: 0;
+  margin: 0;
+}
+#home .hero-art svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.home-inscription {
+  --inscription-ink: #454d40;
+  --inscription-accent: #8d534b;
+  --inscription-muted: #92786a;
+  --inscription-rule: rgba(160, 140, 107, 0.38);
+
+  margin: 32px 0 0;
+  padding: 0;
+  border: none;
+}
+
+/* Editorial heading */
+.inscription-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 0 0 16px;
+  padding: 0;
+  border: none;
+  max-width: none;
+}
+.inscription-heading-text {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  color: #79675b;
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.inscription-heading-text [lang="zh-Hant"] {
+  font-family: "Noto Serif CJK TC", "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+  font-size: 1.05em;
+  letter-spacing: 0.18em;
+}
+.inscription-rule {
+  flex: 1;
+  height: 1px;
+  background: var(--inscription-rule);
+}
+
+/* Bilingual composition */
+.inscription-spread {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0;
+  border: none;
+}
+
+/* Original Chinese inscription */
+.inscription-original {
+  padding: 0 clamp(16px, 3vw, 40px);
+}
+.inscription-zh {
+  margin: 0;
+  font-family: "Noto Serif CJK TC", "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  font-weight: 500;
+  line-height: 1.95;
+  letter-spacing: 0.09em;
+  text-align: center;
+  color: var(--inscription-ink);
+}
+.inscription-zh > span {
+  display: block;
+}
+.inscription-final {
+  position: relative;
+  display: block;
+  margin-top: 2px;
+  font-size: 1.08em;
+  font-weight: 500;
+  color: var(--inscription-accent);
+}
+
+/* Vermilion literary seal */
+.inscription-seal {
+  position: absolute;
+  top: 50%;
+  margin-left: -0.25em;
+  transform: translateY(-50%);
+  display: inline-block;
+  padding: 3px 4px;
+  background: var(--inscription-accent);
+  color: #f5f0e6;
+  font-family: "Noto Serif CJK TC", "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+  font-size: 0.58rem;
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: 0;
+  text-align: center;
+  border-radius: 1px;
+}
+
+/* English translation */
+.inscription-translation {
+  padding: 0 clamp(16px, 3vw, 40px);
+  border-left: 1px solid var(--inscription-rule);
+  font-family: inherit;
+  font-size: clamp(0.95rem, 1.4vw, 1.08rem);
+  font-style: italic;
+  line-height: 1.65;
+  text-align: center;
+  color: var(--inscription-ink);
+}
+.inscription-translation p {
+  margin: 0 0 10px;
+  color: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+.inscription-translation p:last-child {
+  margin-bottom: 0;
+}
+.inscription-translation .inscription-emphasis {
+  color: var(--inscription-accent);
+  font-size: 1.06em;
+  margin-bottom: 0;
+}
+
+/* Closing ornament */
+.inscription-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 24px 0 0;
+  padding: 0;
+}
+.inscription-footer span {
+  flex: 1;
+  height: 1px;
+  background: var(--inscription-rule);
+}
+.inscription-footer i {
+  display: block;
+  width: 4px;
+  height: 4px;
+  background: #b4a087;
+  transform: rotate(45deg);
+}
+
+/* Collection heading spacing */
+#home .home-inscription + .sectionhead {
+  margin-top: 32px;
+  padding-top: 0;
+}
+
+/* Responsive layout */
+@media (max-width: 760px) {
+  #home .hero {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  #home .hero-art {
+    justify-self: center;
+    max-width: 480px;
+  }
+  .home-inscription {
+    margin-top: 28px;
+  }
+  .inscription-heading {
+    margin-bottom: 20px;
+  }
+  .inscription-heading-text {
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+  }
+  .inscription-spread {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .inscription-translation {
+    border-left: none;
+  }
+  #home .home-inscription + .sectionhead {
+    margin-top: 28px;
+  }
+}
+
+@media (max-width: 680px) {
+  .inscription-heading {
+    gap: 10px;
+  }
+  .inscription-heading-text {
+    gap: 6px;
+  }
+  .inscription-original {
+    padding: 0 12px;
+  }
+  .inscription-zh {
+    font-size: 1.2rem;
+    line-height: 1.9;
+  }
+  .inscription-translation {
+    padding: 0 12px;
+    font-size: 0.95rem;
+  }
+  .inscription-footer {
+    margin-top: 18px;
+  }
+}
+
+@media (max-width: 360px) {
+  .inscription-heading-text {
+    font-size: 0.6rem;
+    letter-spacing: 0.06em;
+  }
+  .inscription-zh {
+    font-size: 1.05rem;
+    letter-spacing: 0.05em;
+  }
+  .inscription-seal {
+    position: static;
+    transform: none;
+    vertical-align: middle;
+    margin-left: -0.15em;
+  }
+  .inscription-translation br {
+    display: none;
+  }
+  .inscription-translation p {
+    text-wrap: pretty;
+  }
+}
+
+/* 01 · Inscription heading */
+#home .inscription-heading-text {
+  font-size: 0.9rem;
+  letter-spacing: 0.11em;
+  color: #615247;
+}
+@media (max-width: 760px) {
+  #home .inscription-heading-text {
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+  }
+}
+@media (max-width: 360px) {
+  #home .inscription-heading-text {
+    font-size: 0.66rem;
+    letter-spacing: 0.05em;
+  }
+}
+
+/* 02 · Collection card descriptions */
+#home .tile p {
+  font-size: 15px;
+  line-height: 1.65;
 }
